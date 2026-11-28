@@ -1,0 +1,307 @@
+<title>Kapaksız</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one reading-desk column; the cover sits on a cloth-bound board, a library catalog card answers it. */
+:root {
+  --cloth: #e6e9e4;      /* page ground, bookcloth grey-green */
+  --board: #d3d9d1;      /* the board the cover lies on */
+  --ink: #1d2a26;        /* text */
+  --muted: #5a6a63;
+  --card: #fbfbf7;       /* catalog card stock */
+  --rule: #c9938a;       /* catalog card red rule */
+  --accent: #1f5c4a;     /* bottle green, buttons */
+  --accent-ink: #f4f7f3;
+  --ok: #2f7d4f;
+  --bad: #b2402f;
+  --line: #bfc8bf;
+  --f-display: "Young Serif", Georgia, "Times New Roman", serif;
+  --f-body: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --cloth: #121a18; --board: #1b2522; --ink: #e4ebe6; --muted: #9aaba3;
+    --card: #222c29; --rule: #b4685c; --accent: #5fb394; --accent-ink: #0c1512;
+    --ok: #6cc38f; --bad: #e57b68; --line: #33413c; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --cloth: #121a18; --board: #1b2522; --ink: #e4ebe6; --muted: #9aaba3;
+  --card: #222c29; --rule: #b4685c; --accent: #5fb394; --accent-ink: #0c1512;
+  --ok: #6cc38f; --bad: #e57b68; --line: #33413c; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html, body { min-height: 100%; }
+body {
+  background: var(--cloth); color: var(--ink); font-family: var(--f-body); font-size: 16px; line-height: 1.5;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 20px 40px;
+}
+.wrap { max-width: 920px; margin: 0 auto; display: grid; gap: 20px; }
+header { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+h1 { font-family: var(--f-display); font-weight: 400; font-size: clamp(30px, 6vw, 44px); margin: 0; letter-spacing: -0.01em; line-height: 1; }
+h1 small { display: block; font-family: var(--f-body); font-size: 14px; color: var(--muted); letter-spacing: 0; margin-top: 8px; font-weight: 500; }
+.stats { display: flex; gap: 18px; font-family: var(--f-mono); font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.stats b { display: block; font-size: 22px; color: var(--ink); font-weight: 500; }
+
+.desk { display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: 28px; align-items: start; }
+@media (max-width: 720px) { .desk { grid-template-columns: minmax(0, 1fr); } }
+
+.board { background: var(--board); border-radius: 6px; padding: 22px; display: grid; justify-items: center; gap: 12px; }
+.cover {
+  width: 100%; max-width: 296px; aspect-ratio: 2 / 3; border-radius: 2px 5px 5px 2px; overflow: hidden; position: relative;
+  box-shadow: 0 1px 0 rgba(0,0,0,.08), 0 14px 30px -12px rgba(0,0,0,.45), inset 0 0 0 1px rgba(0,0,0,.06);
+  background: var(--line);
+}
+.cover img { width: 100%; height: 100%; object-fit: cover; display: block; transition: filter .5s ease; }
+.cover::before { /* spine crease */
+  content: ""; position: absolute; inset: 0 auto 0 0; width: 10px; z-index: 1;
+  background: linear-gradient(90deg, rgba(0,0,0,.22), rgba(255,255,255,.08) 60%, transparent);
+}
+.callno { font-family: var(--f-mono); font-size: 12px; color: var(--muted); letter-spacing: .06em; }
+
+.play { display: grid; gap: 16px; min-width: 0; }
+.prompt { font-family: var(--f-display); font-size: 24px; margin: 0; line-height: 1.2; text-wrap: balance; }
+form { display: flex; gap: 8px; flex-wrap: wrap; }
+input[type=text] {
+  flex: 1 1 220px; min-width: 0; font: inherit; font-size: 17px; padding: 12px 14px; border-radius: 6px;
+  border: 1.5px solid var(--line); background: var(--card); color: var(--ink);
+}
+input[type=text]:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 25%, transparent); }
+button {
+  font: inherit; font-weight: 600; font-size: 15px; padding: 12px 18px; border-radius: 6px; cursor: pointer;
+  border: 1.5px solid var(--accent); background: var(--accent); color: var(--accent-ink);
+}
+button.ghost { background: transparent; color: var(--ink); border-color: var(--line); font-weight: 500; }
+button.ghost:hover:not(:disabled) { border-color: var(--accent); }
+button:disabled { opacity: .45; cursor: not-allowed; }
+button:focus-visible, input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.hints { display: flex; gap: 8px; flex-wrap: wrap; }
+.hints button { font-size: 14px; padding: 8px 12px; }
+.hintlist { display: grid; gap: 6px; margin: 0; padding: 0; list-style: none; font-size: 15px; }
+.hintlist li { display: flex; gap: 10px; }
+.hintlist span { font-family: var(--f-mono); font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); min-width: 74px; padding-top: 2px; }
+.feedback { min-height: 24px; font-weight: 600; }
+.feedback.bad { color: var(--bad); }
+.feedback.ok { color: var(--ok); }
+.tries { font-family: var(--f-mono); font-size: 13px; color: var(--muted); }
+
+/* library catalog card */
+.catalog {
+  background: var(--card); border-radius: 4px; padding: 18px 20px 16px; position: relative; display: grid; gap: 6px;
+  box-shadow: 0 1px 2px rgba(0,0,0,.08);
+  background-image: repeating-linear-gradient(to bottom, transparent 0 27px, color-mix(in srgb, var(--accent) 14%, transparent) 27px 28px);
+  background-position: 0 44px;
+}
+.catalog::before { content: ""; position: absolute; left: 0; right: 0; top: 40px; height: 1.5px; background: var(--rule); }
+.catalog::after { content: ""; position: absolute; bottom: 10px; left: 50%; width: 14px; height: 14px; margin-left: -7px; border-radius: 50%; background: var(--cloth); box-shadow: inset 0 1px 2px rgba(0,0,0,.25); }
+.catalog .verdict { font-family: var(--f-mono); font-size: 12px; text-transform: uppercase; letter-spacing: .1em; height: 22px; }
+.catalog .verdict.ok { color: var(--ok); } .catalog .verdict.bad { color: var(--bad); }
+.catalog h2 { font-family: var(--f-display); font-weight: 400; font-size: 24px; margin: 8px 0 0; line-height: 1.2; text-wrap: balance; }
+.catalog p { margin: 0; font-size: 15px; }
+.catalog .meta { font-family: var(--f-mono); font-size: 13px; color: var(--muted); padding-bottom: 22px; }
+
+.progress { display: flex; gap: 4px; }
+.progress i { flex: 1; height: 5px; border-radius: 3px; background: var(--line); }
+.progress i.ok { background: var(--ok); } .progress i.bad { background: var(--bad); } .progress i.cur { background: var(--accent); opacity: .6; }
+
+.end { display: grid; gap: 16px; }
+.shelf { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 12px; }
+.shelf figure { margin: 0; display: grid; gap: 4px; }
+.shelf img { width: 100%; aspect-ratio: 2/3; object-fit: cover; border-radius: 2px; box-shadow: 0 6px 14px -8px rgba(0,0,0,.5); }
+.shelf figcaption { font-size: 12px; line-height: 1.3; }
+.shelf figcaption.ok { color: var(--ok); } .shelf figcaption.bad { color: var(--bad); }
+.row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+select { font: inherit; padding: 10px 12px; border-radius: 6px; border: 1.5px solid var(--line); background: var(--card); color: var(--ink); }
+.note { font-size: 13px; color: var(--muted); max-width: 62ch; }
+@media (prefers-reduced-motion: reduce) { .cover img { transition: none; } }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>Kapaksız<small>Yazısı silinmiş kapaktan kitabı bul.</small></h1>
+    <div class="stats" aria-live="polite">
+      <div>PUAN<b id="score">0</b></div>
+      <div>SERİ<b id="streak">0</b></div>
+      <div>EN İYİ<b id="best">0</b></div>
+    </div>
+  </header>
+
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <section class="desk" id="game">
+    <div class="board">
+      <div class="cover"><img id="coverImg" alt="Yazıları silinmiş kitap kapağı"></div>
+      <div class="callno" id="callno"></div>
+    </div>
+
+    <div class="play">
+      <p class="prompt" id="prompt">Bu hangi kitap?</p>
+      <form id="guessForm" autocomplete="off">
+        <input type="text" id="guess" placeholder="Kitabın adını yaz (Türkçe ya da orijinal)" aria-label="Tahminin">
+        <button type="submit" id="submitBtn">Tahmin et</button>
+      </form>
+      <div class="row">
+        <span class="tries" id="tries"></span>
+        <span class="feedback" id="feedback" role="status"></span>
+      </div>
+      <div class="hints">
+        <button class="ghost" type="button" id="hYear">İpucu: yıl (−10)</button>
+        <button class="ghost" type="button" id="hAuthor">İpucu: yazar (−25)</button>
+        <button class="ghost" type="button" id="hLetters">İpucu: ilk harfler (−25)</button>
+        <button class="ghost" type="button" id="skip">Pas geç</button>
+      </div>
+      <ul class="hintlist" id="hintlist"></ul>
+
+      <div class="catalog" id="catalog" hidden>
+        <div class="verdict" id="verdict"></div>
+        <h2 id="cTitle"></h2>
+        <p id="cAuthor"></p>
+        <div class="meta" id="cMeta"></div>
+      </div>
+      <div class="row"><button type="button" id="next" hidden>Sonraki kapak</button></div>
+    </div>
+  </section>
+
+  <section class="end" id="end" hidden>
+    <p class="prompt" id="endTitle"></p>
+    <div class="shelf" id="shelf"></div>
+    <div class="row">
+      <label for="roundLen" class="note">Tur uzunluğu</label>
+      <select id="roundLen"><option value="10">10 kapak</option><option value="20">Tüm 20 kapak</option><option value="5">5 kapak</option></select>
+      <button type="button" id="again">Yeni tur</button>
+    </div>
+  </section>
+
+  <p class="note">Her kapak 100 puan. Yanlış tahmin −10, ipuçları puandan düşer, pas geçmek 0 puan. Küçük yazım hatalarını kabul ediyoruz; Türkçe ya da orijinal adı yazabilirsin. Kapaklar Open Library'den alındı, yazılar yapay zekâ ile silindi, bu yüzden bazı yerlerde hafif lekeler görebilirsin.</p>
+</div>
+
+<script>
+const BOOKS = /*BOOKS*/[];
+const MAX_TRIES = 3;
+
+const $ = id => document.getElementById(id);
+const norm = s => s.toLocaleLowerCase('tr')
+  .replace(/ı/g,'i').replace(/ğ/g,'g').replace(/ü/g,'u').replace(/ş/g,'s').replace(/ö/g,'o').replace(/ç/g,'c').replace(/â/g,'a').replace(/î/g,'i').replace(/û/g,'u')
+  .normalize('NFD').replace(/\p{M}/gu,'')
+  .replace(/['’`]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
+const strip = s => s.replace(/^(the|a|an) /,'');
+function lev(a, b) {
+  const m = a.length, n = b.length; if (!m) return n; if (!n) return m;
+  let prev = Array.from({length: n + 1}, (_, j) => j);
+  for (let i = 1; i <= m; i++) {
+    const cur = [i];
+    for (let j = 1; j <= n; j++) cur[j] = Math.min(prev[j] + 1, cur[j-1] + 1, prev[j-1] + (a[i-1] === b[j-1] ? 0 : 1));
+    prev = cur;
+  }
+  return prev[n];
+}
+function isMatch(guess, book) {
+  const g = strip(norm(guess)); if (g.length < 2) return false;
+  return book.aliases.some(a => {
+    const t = strip(norm(a));
+    if (g === t) return true;
+    const tol = t.length <= 4 ? 0 : t.length <= 8 ? 1 : t.length <= 16 ? 2 : 3;
+    return lev(g, t) <= tol;
+  });
+}
+
+let order = [], idx = 0, score = 0, streak = 0, results = [], st;
+const store = { get(k){ try { return localStorage.getItem(k); } catch(e) { return null; } }, set(k,v){ try { localStorage.setItem(k,v); } catch(e) {} } };
+$('best').textContent = store.get('kapaksiz-best') || 0;
+
+function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+
+function startRound() {
+  const n = +($('roundLen').value || 10);
+  order = shuffle(BOOKS.slice()).slice(0, n); idx = 0; score = 0; streak = 0; results = [];
+  $('end').hidden = true; $('game').hidden = false;
+  render();
+}
+function renderProgress() {
+  $('progress').innerHTML = order.map((_, i) => `<i class="${i < results.length ? (results[i].ok ? 'ok' : 'bad') : i === idx ? 'cur' : ''}"></i>`).join('');
+}
+function render() {
+  const b = order[idx];
+  st = { tries: 0, penalty: 0, hints: new Set(), done: false };
+  $('coverImg').src = 'covers/' + b.slug + '.jpg';
+  $('callno').textContent = `KAPAK ${String(idx + 1).padStart(2,'0')} / ${String(order.length).padStart(2,'0')}`;
+  $('guess').value = ''; $('guess').disabled = false; $('submitBtn').disabled = false;
+  ['hYear','hAuthor','hLetters','skip'].forEach(id => $(id).disabled = false);
+  $('hintlist').innerHTML = ''; $('feedback').textContent = ''; $('feedback').className = 'feedback';
+  $('catalog').hidden = true; $('next').hidden = true;
+  $('tries').textContent = `${MAX_TRIES} hakkın var`;
+  $('score').textContent = score; $('streak').textContent = streak;
+  renderProgress();
+  $('guess').focus({ preventScroll: true });
+}
+function addHint(label, text) {
+  const li = document.createElement('li'); li.innerHTML = `<span>${label}</span><div></div>`; li.lastChild.textContent = text; $('hintlist').appendChild(li);
+}
+function lettersHint(t) {
+  return t.split(' ').map(w => [...w].map((c, i) => i === 0 || !/\p{L}|\d/u.test(c) ? c : '_').join('')).join('  ');
+}
+function hint(kind) {
+  if (st.done || st.hints.has(kind)) return;
+  const b = order[idx]; st.hints.add(kind);
+  if (kind === 'year') { st.penalty += 10; addHint('Yıl', b.year); $('hYear').disabled = true; }
+  if (kind === 'author') { st.penalty += 25; addHint('Yazar', b.author); $('hAuthor').disabled = true; }
+  if (kind === 'letters') { st.penalty += 25; addHint('Harfler', lettersHint(b.title)); $('hLetters').disabled = true; }
+}
+function finish(ok, gained) {
+  const b = order[idx]; st.done = true;
+  results.push({ book: b, ok, gained });
+  if (ok) { score += gained; streak++; } else streak = 0;
+  $('score').textContent = score; $('streak').textContent = streak;
+  $('guess').disabled = true; $('submitBtn').disabled = true;
+  ['hYear','hAuthor','hLetters','skip'].forEach(id => $(id).disabled = true);
+  $('verdict').textContent = ok ? `Doğru · +${gained} puan` : 'Bu sefer olmadı';
+  $('verdict').className = 'verdict ' + (ok ? 'ok' : 'bad');
+  $('cTitle').textContent = b.title; $('cAuthor').textContent = b.author;
+  if (b.original && b.original !== b.title) $('cMeta').textContent = `${b.year} · Orijinal adı: ${b.original}`; else $('cMeta').textContent = String(b.year);
+  $('catalog').hidden = false; $('next').hidden = false;
+  $('next').textContent = idx + 1 < order.length ? 'Sonraki kapak' : 'Sonuçları gör';
+  $('next').focus({ preventScroll: true });
+  renderProgress();
+}
+$('guessForm').addEventListener('submit', e => {
+  e.preventDefault(); if (st.done) return;
+  const g = $('guess').value.trim(); if (!g) return;
+  const b = order[idx];
+  if (isMatch(g, b)) { finish(true, Math.max(10, 100 - st.penalty)); return; }
+  st.tries++; st.penalty += 10;
+  const left = MAX_TRIES - st.tries;
+  if (left <= 0) { finish(false, 0); $('feedback').textContent = ''; return; }
+  $('feedback').textContent = `“${g}” değil.`; $('feedback').className = 'feedback bad';
+  $('tries').textContent = `${left} hakkın kaldı`;
+  $('guess').select();
+});
+$('hYear').onclick = () => hint('year');
+$('hAuthor').onclick = () => hint('author');
+$('hLetters').onclick = () => hint('letters');
+$('skip').onclick = () => { if (!st.done) finish(false, 0); };
+$('next').onclick = () => { idx++; if (idx < order.length) render(); else showEnd(); };
+$('again').onclick = startRound;
+
+function showEnd() {
+  $('game').hidden = true; $('end').hidden = false;
+  const correct = results.filter(r => r.ok).length;
+  const best = Math.max(+(store.get('kapaksiz-best') || 0), score);
+  store.set('kapaksiz-best', best); $('best').textContent = best;
+  $('endTitle').textContent = `${order.length} kapaktan ${correct} tanesini bildin, ${score} puan.`;
+  $('shelf').innerHTML = '';
+  results.forEach(r => {
+    const f = document.createElement('figure');
+    f.innerHTML = `<img alt=""><figcaption class="${r.ok ? 'ok' : 'bad'}"></figcaption>`;
+    f.querySelector('img').src = 'covers/' + r.book.slug + '.jpg';
+    f.querySelector('figcaption').textContent = (r.ok ? '✓ ' : '✗ ') + r.book.title;
+    $('shelf').appendChild(f);
+  });
+  renderProgress();
+}
+startRound();
+</script>
