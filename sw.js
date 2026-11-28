@@ -1,5 +1,5 @@
-const CACHE = 'thebook-038e271f47';
-const FILES = ["./", "index.html", "manifest.webmanifest", "icon-192.png", "icon-512.png", "apple-touch-icon.png", "covers/alchemist.jpg", "covers/animalfarm.jpg", "covers/benimadim.jpg", "covers/catcher.jpg", "covers/dune.jpg", "covers/frankenstein.jpg", "covers/harrypotter.jpg", "covers/hobbit.jpg", "covers/incememed.jpg", "covers/kurkmanto.jpg", "covers/littleprince.jpg", "covers/mobydick.jpg", "covers/mockingbird.jpg", "covers/saatleri.jpg"];
+const CACHE = 'thebook-4874f57fa2';
+const FILES = ["./", "index.html", "manifest.webmanifest", "icon-192.png", "icon-512.png", "apple-touch-icon.png", "covers/1984.jpg", "covers/alchemist.jpg", "covers/animalfarm.jpg", "covers/benimadim.jpg", "covers/catcher.jpg", "covers/crimepunishment.jpg", "covers/dune.jpg", "covers/frankenstein.jpg", "covers/gatsby.jpg", "covers/harrypotter.jpg", "covers/hobbit.jpg", "covers/incememed.jpg", "covers/kurkmanto.jpg", "covers/littleprince.jpg", "covers/lotr.jpg", "covers/mobydick.jpg", "covers/mockingbird.jpg", "covers/prideprejudice.jpg", "covers/saatleri.jpg", "covers/tutunamayanlar.jpg"];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES))); self.skipWaiting(); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k))))); self.clients.claim(); });
 self.addEventListener('fetch', e => {
