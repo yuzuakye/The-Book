@@ -25,7 +25,7 @@ head = f'''<!doctype html>
 </head>
 <body>
 '''
-sw_reg = "\n<script>if ('serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register('sw.js'));</script>\n</body>\n</html>\n"
+sw_reg = "\n<script>if ('serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then(r => r.update()));\nif ('serviceWorker' in navigator) { let had = !!navigator.serviceWorker.controller; navigator.serviceWorker.addEventListener('controllerchange', () => { if (had && !(typeof results !== 'undefined' && results.length)) location.reload(); had = true; }); }</script>\n</body>\n</html>\n"
 open(P + '/index.html', 'w').write(head + body + sw_reg)
 json.dump({"name": "The Book", "short_name": "The Book", "description": "Yazısı silinmiş kapaktan kitabı bul.",
   "lang": "tr", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#e6e9e4", "theme_color": "#1f5c4a",
@@ -38,11 +38,20 @@ const FILES = {json.dumps(files)};
 self.addEventListener('install', e => {{ e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES))); self.skipWaiting(); }});
 self.addEventListener('activate', e => {{ e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k))))); self.clients.claim(); }});
 self.addEventListener('fetch', e => {{
-  if (e.request.method !== 'GET') return;
-  e.respondWith(caches.match(e.request, {{ ignoreSearch: true }}).then(r => r || fetch(e.request).then(res => {{
-    if (res.ok && (new URL(e.request.url).origin === location.origin || e.request.url.includes('fonts.g'))) {{ const copy = res.clone(); caches.open(CACHE).then(c => c.put(e.request, copy)); }}
+  const req = e.request;
+  if (req.method !== 'GET') return;
+  const url = new URL(req.url);
+  const isPage = req.mode === 'navigate' || url.pathname.endsWith('/') || url.pathname.endsWith('index.html');
+  if (isPage) {{
+    // network first: an online open always shows the latest version
+    e.respondWith(fetch(req).then(res => {{ const copy = res.clone(); caches.open(CACHE).then(c => c.put('index.html', copy)); return res; }})
+      .catch(() => caches.match('index.html')));
+    return;
+  }}
+  e.respondWith(caches.match(req, {{ ignoreSearch: true }}).then(r => r || fetch(req).then(res => {{
+    if (res.ok && (url.origin === location.origin || url.hostname.endsWith('gstatic.com') || url.hostname.endsWith('googleapis.com'))) {{ const copy = res.clone(); caches.open(CACHE).then(c => c.put(req, copy)); }}
     return res;
-  }}).catch(() => caches.match('index.html'))));
+  }})));
 }});
 ''')
 open(P + '/.nojekyll', 'w').write('')
