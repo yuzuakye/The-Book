@@ -1,4 +1,4 @@
-const CACHE = 'kapaksiz-56b7b10158';
+const CACHE = 'thebook-8a76f32078';
 const FILES = ["./", "index.html", "manifest.webmanifest", "icon-192.png", "icon-512.png", "apple-touch-icon.png", "covers/alchemist.jpg", "covers/animalfarm.jpg", "covers/benimadim.jpg", "covers/catcher.jpg", "covers/dune.jpg", "covers/frankenstein.jpg", "covers/harrypotter.jpg", "covers/hobbit.jpg", "covers/incememed.jpg", "covers/kurkmanto.jpg", "covers/littleprince.jpg", "covers/mobydick.jpg", "covers/mockingbird.jpg", "covers/saatleri.jpg"];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES))); self.skipWaiting(); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k))))); self.clients.claim(); });

@@ -1,4 +1,4 @@
-# Kapaksız
+# The Book
 
 Yazıları silinmiş kitap kapaklarından kitabın adını tahmin etme oyunu (kişisel prototip).
 

@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<title>Kapaksız</title>
+<title>The Book</title>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="theme-color" content="#1f5c4a">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Kapaksız">
+<meta name="apple-mobile-web-app-title" content="The Book">
 <style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)} body{margin:0} img{max-width:100%}</style>
 </head>
 <body>
@@ -140,7 +140,7 @@ select { font: inherit; padding: 10px 12px; border-radius: 6px; border: 1.5px so
 
 <div class="wrap">
   <header>
-    <h1>Kapaksız<small>Yazısı silinmiş kapaktan kitabı bul.</small></h1>
+    <h1>The Book<small>Yazısı silinmiş kapaktan kitabı bul.</small></h1>
     <div class="stats" aria-live="polite">
       <div>PUAN<b id="score">0</b></div>
       <div>SERİ<b id="streak">0</b></div>
@@ -229,7 +229,7 @@ function isMatch(guess, book) {
 
 let order = [], idx = 0, score = 0, streak = 0, results = [], st;
 const store = { get(k){ try { return localStorage.getItem(k); } catch(e) { return null; } }, set(k,v){ try { localStorage.setItem(k,v); } catch(e) {} } };
-$('best').textContent = store.get('kapaksiz-best') || 0;
+$('best').textContent = store.get('thebook-best') || 0;
 
 function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 
@@ -307,8 +307,8 @@ $('again').onclick = startRound;
 function showEnd() {
   $('game').hidden = true; $('end').hidden = false;
   const correct = results.filter(r => r.ok).length;
-  const best = Math.max(+(store.get('kapaksiz-best') || 0), score);
-  store.set('kapaksiz-best', best); $('best').textContent = best;
+  const best = Math.max(+(store.get('thebook-best') || 0), score);
+  store.set('thebook-best', best); $('best').textContent = best;
   $('endTitle').textContent = `${order.length} kapaktan ${correct} tanesini bildin, ${score} puan.`;
   $('shelf').innerHTML = '';
   results.forEach(r => {

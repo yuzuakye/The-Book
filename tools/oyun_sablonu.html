@@ -1,4 +1,4 @@
-<title>Kapaksız</title>
+<title>The Book</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
@@ -123,7 +123,7 @@ select { font: inherit; padding: 10px 12px; border-radius: 6px; border: 1.5px so
 
 <div class="wrap">
   <header>
-    <h1>Kapaksız<small>Yazısı silinmiş kapaktan kitabı bul.</small></h1>
+    <h1>The Book<small>Yazısı silinmiş kapaktan kitabı bul.</small></h1>
     <div class="stats" aria-live="polite">
       <div>PUAN<b id="score">0</b></div>
       <div>SERİ<b id="streak">0</b></div>
@@ -212,7 +212,7 @@ function isMatch(guess, book) {
 
 let order = [], idx = 0, score = 0, streak = 0, results = [], st;
 const store = { get(k){ try { return localStorage.getItem(k); } catch(e) { return null; } }, set(k,v){ try { localStorage.setItem(k,v); } catch(e) {} } };
-$('best').textContent = store.get('kapaksiz-best') || 0;
+$('best').textContent = store.get('thebook-best') || 0;
 
 function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 
@@ -290,8 +290,8 @@ $('again').onclick = startRound;
 function showEnd() {
   $('game').hidden = true; $('end').hidden = false;
   const correct = results.filter(r => r.ok).length;
-  const best = Math.max(+(store.get('kapaksiz-best') || 0), score);
-  store.set('kapaksiz-best', best); $('best').textContent = best;
+  const best = Math.max(+(store.get('thebook-best') || 0), score);
+  store.set('thebook-best', best); $('best').textContent = best;
   $('endTitle').textContent = `${order.length} kapaktan ${correct} tanesini bildin, ${score} puan.`;
   $('shelf').innerHTML = '';
   results.forEach(r => {
