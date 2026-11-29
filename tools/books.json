@@ -562,5 +562,83 @@
    "wuthering heights"
   ],
   "original": "Wuthering Heights"
+ },
+ {
+  "slug": "askimemnu",
+  "title": "Aşk-ı Memnu",
+  "author": "Halit Ziya Uşaklıgil",
+  "year": 1900,
+  "aliases": [
+   "ask i memnu",
+   "ask-i memnu",
+   "askimemnu",
+   "forbidden love"
+  ]
+ },
+ {
+  "slug": "kar",
+  "title": "Kar",
+  "author": "Orhan Pamuk",
+  "year": 2002,
+  "aliases": [
+   "kar",
+   "snow"
+  ]
+ },
+ {
+  "slug": "icimizdeki",
+  "title": "İçimizdeki Şeytan",
+  "author": "Sabahattin Ali",
+  "year": 1940,
+  "aliases": [
+   "icimizdeki seytan",
+   "the devil within us"
+  ]
+ },
+ {
+  "slug": "kuyucakli",
+  "title": "Kuyucaklı Yusuf",
+  "author": "Sabahattin Ali",
+  "year": 1937,
+  "aliases": [
+   "kuyucakli yusuf",
+   "yusuf of kuyucak"
+  ]
+ },
+ {
+  "slug": "masumiyet",
+  "title": "Masumiyet Müzesi",
+  "author": "Orhan Pamuk",
+  "year": 2008,
+  "aliases": [
+   "masumiyet muzesi",
+   "the museum of innocence",
+   "museum of innocence"
+  ]
+ },
+ {
+  "slug": "dracula",
+  "title": "Drakula",
+  "author": "Bram Stoker",
+  "year": 1897,
+  "aliases": [
+   "drakula",
+   "dracula"
+  ],
+  "original": "Dracula"
+ },
+ {
+  "slug": "metamorphosis",
+  "title": "Dönüşüm",
+  "author": "Franz Kafka",
+  "year": 1915,
+  "aliases": [
+   "donusum",
+   "metamorfoz",
+   "the metamorphosis",
+   "metamorphosis",
+   "die verwandlung"
+  ],
+  "original": "Die Verwandlung"
  }
 ]
