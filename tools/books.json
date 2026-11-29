@@ -1599,5 +1599,415 @@
    "call of the wild"
   ],
   "original": "The Call of the Wild"
+ },
+ {
+  "slug": "catchingfire",
+  "title": "Açlık Oyunları: Ateşi Yakalamak",
+  "author": "Suzanne Collins",
+  "year": 2009,
+  "aliases": [
+   "atesi yakalamak",
+   "aclik oyunlari atesi yakalamak",
+   "catching fire"
+  ],
+  "original": "Catching Fire"
+ },
+ {
+  "slug": "mockingjay",
+  "title": "Açlık Oyunları: Alaycı Kuş",
+  "author": "Suzanne Collins",
+  "year": 2010,
+  "aliases": [
+   "alayci kus",
+   "aclik oyunlari alayci kus",
+   "mockingjay"
+  ],
+  "original": "Mockingjay"
+ },
+ {
+  "slug": "divergent",
+  "title": "Uyumsuz",
+  "author": "Veronica Roth",
+  "year": 2011,
+  "aliases": [
+   "uyumsuz",
+   "divergent"
+  ],
+  "original": "Divergent"
+ },
+ {
+  "slug": "mazerunner",
+  "title": "Labirent: Ölümcül Kaçış",
+  "author": "James Dashner",
+  "year": 2009,
+  "aliases": [
+   "labirent",
+   "labirent olumcul kacis",
+   "the maze runner",
+   "maze runner"
+  ],
+  "original": "The Maze Runner"
+ },
+ {
+  "slug": "giver",
+  "title": "Seçilmiş Kişi",
+  "author": "Lois Lowry",
+  "year": 1993,
+  "aliases": [
+   "secilmis kisi",
+   "the giver",
+   "giver",
+   "verici"
+  ],
+  "original": "The Giver"
+ },
+ {
+  "slug": "twotowers",
+  "title": "Yüzüklerin Efendisi: İki Kule",
+  "author": "J.R.R. Tolkien",
+  "year": 1954,
+  "aliases": [
+   "iki kule",
+   "yuzuklerin efendisi iki kule",
+   "the two towers",
+   "two towers"
+  ],
+  "original": "The Two Towers"
+ },
+ {
+  "slug": "returnking",
+  "title": "Yüzüklerin Efendisi: Kralın Dönüşü",
+  "author": "J.R.R. Tolkien",
+  "year": 1955,
+  "aliases": [
+   "kralin donusu",
+   "yuzuklerin efendisi kralin donusu",
+   "the return of the king",
+   "return of the king"
+  ],
+  "original": "The Return of the King"
+ },
+ {
+  "slug": "silmarillion",
+  "title": "Silmarillion",
+  "author": "J.R.R. Tolkien",
+  "year": 1977,
+  "aliases": [
+   "silmarillion",
+   "the silmarillion"
+  ],
+  "original": "The Silmarillion"
+ },
+ {
+  "slug": "narnia",
+  "title": "Aslan, Cadı ve Dolap",
+  "author": "C.S. Lewis",
+  "year": 1950,
+  "aliases": [
+   "aslan cadi ve dolap",
+   "narnia",
+   "narnia gunlukleri",
+   "the lion the witch and the wardrobe"
+  ],
+  "original": "The Lion, the Witch and the Wardrobe"
+ },
+ {
+  "slug": "artemis",
+  "title": "Artemis Fowl",
+  "author": "Eoin Colfer",
+  "year": 2001,
+  "aliases": [
+   "artemis fowl"
+  ]
+ },
+ {
+  "slug": "eragon",
+  "title": "Eragon",
+  "author": "Christopher Paolini",
+  "year": 2002,
+  "aliases": [
+   "eragon"
+  ]
+ },
+ {
+  "slug": "inkheart",
+  "title": "Mürekkep Yürek",
+  "author": "Cornelia Funke",
+  "year": 2003,
+  "aliases": [
+   "murekkep yurek",
+   "inkheart",
+   "tintenherz"
+  ],
+  "original": "Tintenherz"
+ },
+ {
+  "slug": "wrinkle",
+  "title": "Zamanda Kırışma",
+  "author": "Madeleine L'Engle",
+  "year": 1962,
+  "aliases": [
+   "zamanda kirisma",
+   "a wrinkle in time",
+   "wrinkle in time"
+  ],
+  "original": "A Wrinkle in Time"
+ },
+ {
+  "slug": "holes",
+  "title": "Çukurlar",
+  "author": "Louis Sachar",
+  "year": 1998,
+  "aliases": [
+   "cukurlar",
+   "holes"
+  ],
+  "original": "Holes"
+ },
+ {
+  "slug": "wonder",
+  "title": "Mucize",
+  "author": "R.J. Palacio",
+  "year": 2012,
+  "aliases": [
+   "mucize",
+   "wonder",
+   "mucize cocuk"
+  ],
+  "original": "Wonder"
+ },
+ {
+  "slug": "inferno",
+  "title": "Cehennem",
+  "author": "Dan Brown",
+  "year": 2013,
+  "aliases": [
+   "cehennem",
+   "inferno"
+  ],
+  "original": "Inferno"
+ },
+ {
+  "slug": "lostworldjp",
+  "title": "Kayıp Dünya",
+  "author": "Michael Crichton",
+  "year": 1995,
+  "aliases": [
+   "kayip dunya",
+   "the lost world",
+   "jurassic park kayip dunya"
+  ],
+  "original": "The Lost World"
+ },
+ {
+  "slug": "greenmile",
+  "title": "Yeşil Yol",
+  "author": "Stephen King",
+  "year": 1996,
+  "aliases": [
+   "yesil yol",
+   "the green mile",
+   "green mile"
+  ],
+  "original": "The Green Mile"
+ },
+ {
+  "slug": "cujo",
+  "title": "Cujo",
+  "author": "Stephen King",
+  "year": 1981,
+  "aliases": [
+   "cujo"
+  ]
+ },
+ {
+  "slug": "firestarter",
+  "title": "Ateş Çıkaran",
+  "author": "Stephen King",
+  "year": 1980,
+  "aliases": [
+   "ates cikaran",
+   "firestarter"
+  ],
+  "original": "Firestarter"
+ },
+ {
+  "slug": "reddragon",
+  "title": "Kırmızı Ejder",
+  "author": "Thomas Harris",
+  "year": 1981,
+  "aliases": [
+   "kirmizi ejder",
+   "red dragon"
+  ],
+  "original": "Red Dragon"
+ },
+ {
+  "slug": "phantom",
+  "title": "Operadaki Hayalet",
+  "author": "Gaston Leroux",
+  "year": 1910,
+  "aliases": [
+   "operadaki hayalet",
+   "the phantom of the opera",
+   "phantom of the opera",
+   "le fantome de lopera"
+  ],
+  "original": "Le Fantôme de l'Opéra"
+ },
+ {
+  "slug": "kingsolomon",
+  "title": "Kral Süleyman'ın Madenleri",
+  "author": "H. Rider Haggard",
+  "year": 1885,
+  "aliases": [
+   "kral suleymanin madenleri",
+   "king solomons mines"
+  ],
+  "original": "King Solomon's Mines"
+ },
+ {
+  "slug": "journeycenter",
+  "title": "Dünyanın Merkezine Yolculuk",
+  "author": "Jules Verne",
+  "year": 1864,
+  "aliases": [
+   "dunyanin merkezine yolculuk",
+   "arzin merkezine yolculuk",
+   "journey to the center of the earth",
+   "voyage au centre de la terre"
+  ],
+  "original": "Voyage au centre de la Terre"
+ },
+ {
+  "slug": "shogun",
+  "title": "Şogun",
+  "author": "James Clavell",
+  "year": 1975,
+  "aliases": [
+   "sogun",
+   "shogun"
+  ],
+  "original": "Shōgun"
+ },
+ {
+  "slug": "notebook",
+  "title": "Not Defteri",
+  "author": "Nicholas Sparks",
+  "year": 1996,
+  "aliases": [
+   "not defteri",
+   "the notebook",
+   "notebook",
+   "nefes nefese"
+  ],
+  "original": "The Notebook"
+ },
+ {
+  "slug": "lovelybones",
+  "title": "Cennetten Bakarken",
+  "author": "Alice Sebold",
+  "year": 2002,
+  "aliases": [
+   "cennetten bakarken",
+   "the lovely bones",
+   "lovely bones"
+  ],
+  "original": "The Lovely Bones"
+ },
+ {
+  "slug": "curiousdog",
+  "title": "Gece Köpeğin Tuhaf Olayı",
+  "author": "Mark Haddon",
+  "year": 2003,
+  "aliases": [
+   "gece kopegin tuhaf olayi",
+   "super gece kopegin tuhaf olayi",
+   "the curious incident of the dog in the night time",
+   "curious incident"
+  ],
+  "original": "The Curious Incident of the Dog in the Night-Time"
+ },
+ {
+  "slug": "nightcircus",
+  "title": "Gece Sirki",
+  "author": "Erin Morgenstern",
+  "year": 2011,
+  "aliases": [
+   "gece sirki",
+   "the night circus",
+   "night circus"
+  ],
+  "original": "The Night Circus"
+ },
+ {
+  "slug": "thehelp",
+  "title": "Duyguların Rengi",
+  "author": "Kathryn Stockett",
+  "year": 2009,
+  "aliases": [
+   "duygularin rengi",
+   "the help",
+   "yardimci"
+  ],
+  "original": "The Help"
+ },
+ {
+  "slug": "dunemessiah",
+  "title": "Dune Mesihi",
+  "author": "Frank Herbert",
+  "year": 1969,
+  "aliases": [
+   "dune mesihi",
+   "dune messiah"
+  ],
+  "original": "Dune Messiah"
+ },
+ {
+  "slug": "hyperion",
+  "title": "Hyperion'un Düşüşü",
+  "author": "Dan Simmons",
+  "year": 1990,
+  "aliases": [
+   "hyperionun dususu",
+   "the fall of hyperion",
+   "hyperion"
+  ],
+  "original": "The Fall of Hyperion"
+ },
+ {
+  "slug": "childhoodend",
+  "title": "Çocukluğun Sonu",
+  "author": "Arthur C. Clarke",
+  "year": 1953,
+  "aliases": [
+   "cocuklugun sonu",
+   "childhoods end"
+  ],
+  "original": "Childhood's End"
+ },
+ {
+  "slug": "dragonflight",
+  "title": "Ejderha Uçuşu",
+  "author": "Anne McCaffrey",
+  "year": 1968,
+  "aliases": [
+   "ejderha ucusu",
+   "dragonflight",
+   "pern"
+  ],
+  "original": "Dragonflight"
+ },
+ {
+  "slug": "avalon",
+  "title": "Avalon'un Sisleri",
+  "author": "Marion Zimmer Bradley",
+  "year": 1983,
+  "aliases": [
+   "avalonun sisleri",
+   "the mists of avalon",
+   "mists of avalon"
+  ],
+  "original": "The Mists of Avalon"
  }
 ]
