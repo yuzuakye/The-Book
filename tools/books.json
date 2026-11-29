@@ -640,5 +640,357 @@
    "die verwandlung"
   ],
   "original": "Die Verwandlung"
+ },
+ {
+  "slug": "jaws",
+  "title": "Jaws",
+  "author": "Peter Benchley",
+  "year": 1974,
+  "aliases": [
+   "jaws",
+   "denizin dislerinde",
+   "denizin disleri"
+  ]
+ },
+ {
+  "slug": "godfather",
+  "title": "Baba",
+  "author": "Mario Puzo",
+  "year": 1969,
+  "aliases": [
+   "baba",
+   "the godfather",
+   "godfather"
+  ],
+  "original": "The Godfather"
+ },
+ {
+  "slug": "shining",
+  "title": "Medyum",
+  "author": "Stephen King",
+  "year": 1977,
+  "aliases": [
+   "medyum",
+   "the shining",
+   "shining",
+   "cinnet"
+  ],
+  "original": "The Shining"
+ },
+ {
+  "slug": "it",
+  "title": "O",
+  "author": "Stephen King",
+  "year": 1986,
+  "aliases": [
+   "o",
+   "it"
+  ],
+  "original": "It"
+ },
+ {
+  "slug": "jurassic",
+  "title": "Jurassic Park",
+  "author": "Michael Crichton",
+  "year": 1990,
+  "aliases": [
+   "jurassic park",
+   "jura parki"
+  ]
+ },
+ {
+  "slug": "silence",
+  "title": "Kuzuların Sessizliği",
+  "author": "Thomas Harris",
+  "year": 1988,
+  "aliases": [
+   "kuzularin sessizligi",
+   "the silence of the lambs",
+   "silence of the lambs"
+  ],
+  "original": "The Silence of the Lambs"
+ },
+ {
+  "slug": "cuckoo",
+  "title": "Guguk Kuşu",
+  "author": "Ken Kesey",
+  "year": 1962,
+  "aliases": [
+   "guguk kusu",
+   "bir kus guguk kusunun yuvasi uzerinden uctu",
+   "one flew over the cuckoos nest"
+  ],
+  "original": "One Flew Over the Cuckoo's Nest"
+ },
+ {
+  "slug": "catch22",
+  "title": "Catch-22",
+  "author": "Joseph Heller",
+  "year": 1961,
+  "aliases": [
+   "catch 22",
+   "catch22",
+   "madde 22"
+  ]
+ },
+ {
+  "slug": "grapes",
+  "title": "Gazap Üzümleri",
+  "author": "John Steinbeck",
+  "year": 1939,
+  "aliases": [
+   "gazap uzumleri",
+   "the grapes of wrath",
+   "grapes of wrath"
+  ],
+  "original": "The Grapes of Wrath"
+ },
+ {
+  "slug": "belljar",
+  "title": "Sırça Fanus",
+  "author": "Sylvia Plath",
+  "year": 1963,
+  "aliases": [
+   "sirca fanus",
+   "the bell jar",
+   "bell jar"
+  ],
+  "original": "The Bell Jar"
+ },
+ {
+  "slug": "foundation",
+  "title": "Vakıf",
+  "author": "Isaac Asimov",
+  "year": 1951,
+  "aliases": [
+   "vakif",
+   "foundation"
+  ],
+  "original": "Foundation"
+ },
+ {
+  "slug": "neuromancer",
+  "title": "Neuromancer",
+  "author": "William Gibson",
+  "year": 1984,
+  "aliases": [
+   "neuromancer",
+   "neuromans"
+  ]
+ },
+ {
+  "slug": "androids",
+  "title": "Androidler Elektrikli Koyun Düşler mi?",
+  "author": "Philip K. Dick",
+  "year": 1968,
+  "aliases": [
+   "androidler elektrikli koyun dusler mi",
+   "do androids dream of electric sheep",
+   "blade runner"
+  ],
+  "original": "Do Androids Dream of Electric Sheep?"
+ },
+ {
+  "slug": "willywonka",
+  "title": "Charlie'nin Çikolata Fabrikası",
+  "author": "Roald Dahl",
+  "year": 1964,
+  "aliases": [
+   "charlienin cikolata fabrikasi",
+   "charlie nin cikolata fabrikasi",
+   "charlie and the chocolate factory",
+   "cikolata fabrikasi"
+  ],
+  "original": "Charlie and the Chocolate Factory"
+ },
+ {
+  "slug": "matilda",
+  "title": "Matilda",
+  "author": "Roald Dahl",
+  "year": 1988,
+  "aliases": [
+   "matilda"
+  ]
+ },
+ {
+  "slug": "wizardoz",
+  "title": "Oz Büyücüsü",
+  "author": "L. Frank Baum",
+  "year": 1900,
+  "aliases": [
+   "oz buyucusu",
+   "the wizard of oz",
+   "wizard of oz",
+   "the wonderful wizard of oz"
+  ],
+  "original": "The Wonderful Wizard of Oz"
+ },
+ {
+  "slug": "junglebook",
+  "title": "Orman Kitabı",
+  "author": "Rudyard Kipling",
+  "year": 1894,
+  "aliases": [
+   "orman kitabi",
+   "the jungle book",
+   "jungle book"
+  ],
+  "original": "The Jungle Book"
+ },
+ {
+  "slug": "robinson",
+  "title": "Robinson Crusoe",
+  "author": "Daniel Defoe",
+  "year": 1719,
+  "aliases": [
+   "robinson crusoe",
+   "robinson"
+  ]
+ },
+ {
+  "slug": "gulliver",
+  "title": "Gulliver'in Gezileri",
+  "author": "Jonathan Swift",
+  "year": 1726,
+  "aliases": [
+   "gulliverin gezileri",
+   "gulliver in gezileri",
+   "gullivers travels",
+   "gulliver"
+  ],
+  "original": "Gulliver's Travels"
+ },
+ {
+  "slug": "aroundworld",
+  "title": "Seksen Günde Devrialem",
+  "author": "Jules Verne",
+  "year": 1872,
+  "aliases": [
+   "seksen gunde devrialem",
+   "80 gunde devrialem",
+   "seksen gunde dunya turu",
+   "around the world in eighty days",
+   "around the world in 80 days"
+  ],
+  "original": "Le Tour du monde en quatre-vingts jours"
+ },
+ {
+  "slug": "twentythousand",
+  "title": "Denizler Altında Yirmi Bin Fersah",
+  "author": "Jules Verne",
+  "year": 1870,
+  "aliases": [
+   "denizler altinda yirmi bin fersah",
+   "denizler altinda 20000 fersah",
+   "twenty thousand leagues under the sea",
+   "20000 leagues under the sea"
+  ],
+  "original": "Vingt mille lieues sous les mers"
+ },
+ {
+  "slug": "treasure",
+  "title": "Define Adası",
+  "author": "Robert Louis Stevenson",
+  "year": 1883,
+  "aliases": [
+   "define adasi",
+   "treasure island"
+  ],
+  "original": "Treasure Island"
+ },
+ {
+  "slug": "sherlock",
+  "title": "Baskerville'lerin Köpeği",
+  "author": "Arthur Conan Doyle",
+  "year": 1902,
+  "aliases": [
+   "baskervillerin kopegi",
+   "baskerville lerin kopegi",
+   "the hound of the baskervilles",
+   "hound of the baskervilles"
+  ],
+  "original": "The Hound of the Baskervilles"
+ },
+ {
+  "slug": "orient",
+  "title": "Doğu Ekspresinde Cinayet",
+  "author": "Agatha Christie",
+  "year": 1934,
+  "aliases": [
+   "dogu ekspresinde cinayet",
+   "murder on the orient express",
+   "orient ekspresinde cinayet"
+  ],
+  "original": "Murder on the Orient Express"
+ },
+ {
+  "slug": "rebecca",
+  "title": "Rebecca",
+  "author": "Daphne du Maurier",
+  "year": 1938,
+  "aliases": [
+   "rebecca"
+  ]
+ },
+ {
+  "slug": "norwegianwood",
+  "title": "Norveç Ormanı",
+  "author": "Haruki Murakami",
+  "year": 1987,
+  "aliases": [
+   "norvec ormani",
+   "norwegian wood"
+  ],
+  "original": "ノルウェイの森"
+ },
+ {
+  "slug": "lifeofpi",
+  "title": "Pi'nin Yaşamı",
+  "author": "Yann Martel",
+  "year": 2001,
+  "aliases": [
+   "pinin yasami",
+   "pi nin yasami",
+   "life of pi",
+   "pi"
+  ],
+  "original": "Life of Pi"
+ },
+ {
+  "slug": "shadowwind",
+  "title": "Rüzgarın Gölgesi",
+  "author": "Carlos Ruiz Zafón",
+  "year": 2001,
+  "aliases": [
+   "ruzgarin golgesi",
+   "the shadow of the wind",
+   "la sombra del viento"
+  ],
+  "original": "La sombra del viento"
+ },
+ {
+  "slug": "notredame",
+  "title": "Notre Dame'ın Kamburu",
+  "author": "Victor Hugo",
+  "year": 1831,
+  "aliases": [
+   "notre damein kamburu",
+   "notre damin kamburu",
+   "notre dame in kamburu",
+   "notre dame kamburu",
+   "the hunchback of notre dame",
+   "notre dame de paris"
+  ],
+  "original": "Notre-Dame de Paris"
+ },
+ {
+  "slug": "mrsdalloway",
+  "title": "Mrs Dalloway",
+  "author": "Virginia Woolf",
+  "year": 1925,
+  "aliases": [
+   "mrs dalloway",
+   "bayan dalloway"
+  ]
  }
 ]
