@@ -373,5 +373,194 @@
    "beyaz kale",
    "the white castle"
   ]
+ },
+ {
+  "slug": "bookthief",
+  "title": "Kitap Hırsızı",
+  "author": "Markus Zusak",
+  "year": 2005,
+  "aliases": [
+   "kitap hirsizi",
+   "the book thief",
+   "book thief"
+  ],
+  "original": "The Book Thief"
+ },
+ {
+  "slug": "clockwork",
+  "title": "Otomatik Portakal",
+  "author": "Anthony Burgess",
+  "year": 1962,
+  "aliases": [
+   "otomatik portakal",
+   "a clockwork orange",
+   "clockwork orange"
+  ],
+  "original": "A Clockwork Orange"
+ },
+ {
+  "slug": "dorian",
+  "title": "Dorian Gray'in Portresi",
+  "author": "Oscar Wilde",
+  "year": 1890,
+  "aliases": [
+   "dorian grayin portresi",
+   "dorian gray in portresi",
+   "dorian grayin portresi",
+   "the picture of dorian gray",
+   "picture of dorian gray",
+   "dorian gray"
+  ],
+  "original": "The Picture of Dorian Gray"
+ },
+ {
+  "slug": "gameofthrones",
+  "title": "Taht Oyunları",
+  "author": "George R.R. Martin",
+  "year": 1996,
+  "aliases": [
+   "taht oyunlari",
+   "a game of thrones",
+   "game of thrones",
+   "buz ve atesin sarkisi"
+  ],
+  "original": "A Game of Thrones"
+ },
+ {
+  "slug": "hitchhiker",
+  "title": "Otostopçunun Galaksi Rehberi",
+  "author": "Douglas Adams",
+  "year": 1979,
+  "aliases": [
+   "otostopcunun galaksi rehberi",
+   "the hitchhikers guide to the galaxy",
+   "hitchhikers guide to the galaxy",
+   "hitchhikers guide"
+  ],
+  "original": "The Hitchhiker's Guide to the Galaxy"
+ },
+ {
+  "slug": "janeeyre",
+  "title": "Jane Eyre",
+  "author": "Charlotte Brontë",
+  "year": 1847,
+  "aliases": [
+   "jane eyre"
+  ]
+ },
+ {
+  "slug": "lolita",
+  "title": "Lolita",
+  "author": "Vladimir Nabokov",
+  "year": 1955,
+  "aliases": [
+   "lolita"
+  ]
+ },
+ {
+  "slug": "lordflies",
+  "title": "Sineklerin Tanrısı",
+  "author": "William Golding",
+  "year": 1954,
+  "aliases": [
+   "sineklerin tanrisi",
+   "lord of the flies"
+  ],
+  "original": "Lord of the Flies"
+ },
+ {
+  "slug": "nameofrose",
+  "title": "Gülün Adı",
+  "author": "Umberto Eco",
+  "year": 1980,
+  "aliases": [
+   "gulun adi",
+   "the name of the rose",
+   "name of the rose",
+   "il nome della rosa"
+  ],
+  "original": "Il nome della rosa"
+ },
+ {
+  "slug": "perfume",
+  "title": "Koku",
+  "author": "Patrick Süskind",
+  "year": 1985,
+  "aliases": [
+   "koku",
+   "perfume",
+   "das parfum",
+   "parfum"
+  ],
+  "original": "Das Parfum"
+ },
+ {
+  "slug": "roadmccarthy",
+  "title": "Yol",
+  "author": "Cormac McCarthy",
+  "year": 2006,
+  "aliases": [
+   "yol",
+   "the road"
+  ],
+  "original": "The Road"
+ },
+ {
+  "slug": "siddhartha",
+  "title": "Siddhartha",
+  "author": "Hermann Hesse",
+  "year": 1922,
+  "aliases": [
+   "siddhartha",
+   "sidartha",
+   "siddharta"
+  ]
+ },
+ {
+  "slug": "sophie",
+  "title": "Sofie'nin Dünyası",
+  "author": "Jostein Gaarder",
+  "year": 1991,
+  "aliases": [
+   "sofienin dunyasi",
+   "sofie nin dunyasi",
+   "sophies world",
+   "sofies verden"
+  ],
+  "original": "Sofies verden"
+ },
+ {
+  "slug": "thehandmaid",
+  "title": "Damızlık Kızın Öyküsü",
+  "author": "Margaret Atwood",
+  "year": 1985,
+  "aliases": [
+   "damizlik kizin oykusu",
+   "the handmaids tale",
+   "handmaids tale"
+  ],
+  "original": "The Handmaid's Tale"
+ },
+ {
+  "slug": "twilight",
+  "title": "Alacakaranlık",
+  "author": "Stephenie Meyer",
+  "year": 2005,
+  "aliases": [
+   "alacakaranlik",
+   "twilight"
+  ],
+  "original": "Twilight"
+ },
+ {
+  "slug": "wuthering",
+  "title": "Uğultulu Tepeler",
+  "author": "Emily Brontë",
+  "year": 1847,
+  "aliases": [
+   "ugultulu tepeler",
+   "wuthering heights"
+  ],
+  "original": "Wuthering Heights"
  }
 ]
