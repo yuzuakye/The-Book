@@ -992,5 +992,612 @@
    "mrs dalloway",
    "bayan dalloway"
   ]
+ },
+ {
+  "slug": "carrie",
+  "title": "Carrie",
+  "author": "Stephen King",
+  "year": 1974,
+  "aliases": [
+   "carrie"
+  ]
+ },
+ {
+  "slug": "misery",
+  "title": "Misery",
+  "author": "Stephen King",
+  "year": 1987,
+  "aliases": [
+   "misery",
+   "sefalet"
+  ]
+ },
+ {
+  "slug": "pet",
+  "title": "Hayvan Mezarlığı",
+  "author": "Stephen King",
+  "year": 1983,
+  "aliases": [
+   "hayvan mezarligi",
+   "pet sematary",
+   "pet cemetery"
+  ],
+  "original": "Pet Sematary"
+ },
+ {
+  "slug": "exorcist",
+  "title": "Şeytan",
+  "author": "William Peter Blatty",
+  "year": 1971,
+  "aliases": [
+   "seytan",
+   "the exorcist",
+   "exorcist",
+   "seytan cikarici"
+  ],
+  "original": "The Exorcist"
+ },
+ {
+  "slug": "psycho",
+  "title": "Sapık",
+  "author": "Robert Bloch",
+  "year": 1959,
+  "aliases": [
+   "sapik",
+   "psycho",
+   "psikopat"
+  ],
+  "original": "Psycho"
+ },
+ {
+  "slug": "warworlds",
+  "title": "Dünyalar Savaşı",
+  "author": "H.G. Wells",
+  "year": 1898,
+  "aliases": [
+   "dunyalar savasi",
+   "the war of the worlds",
+   "war of the worlds"
+  ],
+  "original": "The War of the Worlds"
+ },
+ {
+  "slug": "timemachine",
+  "title": "Zaman Makinesi",
+  "author": "H.G. Wells",
+  "year": 1895,
+  "aliases": [
+   "zaman makinesi",
+   "the time machine",
+   "time machine"
+  ],
+  "original": "The Time Machine"
+ },
+ {
+  "slug": "invisible",
+  "title": "Görünmez Adam",
+  "author": "H.G. Wells",
+  "year": 1897,
+  "aliases": [
+   "gorunmez adam",
+   "the invisible man",
+   "invisible man"
+  ],
+  "original": "The Invisible Man"
+ },
+ {
+  "slug": "jekyll",
+  "title": "Dr. Jekyll ve Mr. Hyde",
+  "author": "Robert Louis Stevenson",
+  "year": 1886,
+  "aliases": [
+   "dr jekyll ve mr hyde",
+   "doktor jekyll ve bay hyde",
+   "jekyll ve hyde",
+   "dr jekyll and mr hyde",
+   "strange case of dr jekyll and mr hyde"
+  ],
+  "original": "Strange Case of Dr Jekyll and Mr Hyde"
+ },
+ {
+  "slug": "whitefang",
+  "title": "Beyaz Diş",
+  "author": "Jack London",
+  "year": 1906,
+  "aliases": [
+   "beyaz dis",
+   "white fang"
+  ],
+  "original": "White Fang"
+ },
+ {
+  "slug": "littlewomen",
+  "title": "Küçük Kadınlar",
+  "author": "Louisa May Alcott",
+  "year": 1868,
+  "aliases": [
+   "kucuk kadinlar",
+   "little women"
+  ],
+  "original": "Little Women"
+ },
+ {
+  "slug": "anne",
+  "title": "Yeşil Evli Anne",
+  "author": "L.M. Montgomery",
+  "year": 1908,
+  "aliases": [
+   "yesil evli anne",
+   "anne",
+   "anne of green gables"
+  ],
+  "original": "Anne of Green Gables"
+ },
+ {
+  "slug": "heidi",
+  "title": "Heidi",
+  "author": "Johanna Spyri",
+  "year": 1881,
+  "aliases": [
+   "heidi"
+  ]
+ },
+ {
+  "slug": "secretgarden",
+  "title": "Gizli Bahçe",
+  "author": "Frances Hodgson Burnett",
+  "year": 1911,
+  "aliases": [
+   "gizli bahce",
+   "the secret garden",
+   "secret garden"
+  ],
+  "original": "The Secret Garden"
+ },
+ {
+  "slug": "winnie",
+  "title": "Winnie the Pooh",
+  "author": "A.A. Milne",
+  "year": 1926,
+  "aliases": [
+   "winnie the pooh",
+   "winnie pooh",
+   "ayi winnie",
+   "winnie"
+  ],
+  "original": "Winnie-the-Pooh"
+ },
+ {
+  "slug": "marypoppins",
+  "title": "Mary Poppins",
+  "author": "P.L. Travers",
+  "year": 1934,
+  "aliases": [
+   "mary poppins"
+  ]
+ },
+ {
+  "slug": "bfg",
+  "title": "Koca Sevimli Dev",
+  "author": "Roald Dahl",
+  "year": 1982,
+  "aliases": [
+   "koca sevimli dev",
+   "the bfg",
+   "bfg",
+   "big friendly giant"
+  ],
+  "original": "The BFG"
+ },
+ {
+  "slug": "giantpeach",
+  "title": "James ve Dev Şeftali",
+  "author": "Roald Dahl",
+  "year": 1961,
+  "aliases": [
+   "james ve dev seftali",
+   "james and the giant peach"
+  ],
+  "original": "James and the Giant Peach"
+ },
+ {
+  "slug": "watership",
+  "title": "Watership Tepesi",
+  "author": "Richard Adams",
+  "year": 1972,
+  "aliases": [
+   "watership tepesi",
+   "watership down"
+  ],
+  "original": "Watership Down"
+ },
+ {
+  "slug": "momo",
+  "title": "Momo",
+  "author": "Michael Ende",
+  "year": 1973,
+  "aliases": [
+   "momo"
+  ]
+ },
+ {
+  "slug": "chamber",
+  "title": "Harry Potter ve Sırlar Odası",
+  "author": "J.K. Rowling",
+  "year": 1998,
+  "aliases": [
+   "harry potter ve sirlar odasi",
+   "sirlar odasi",
+   "harry potter and the chamber of secrets",
+   "chamber of secrets"
+  ],
+  "original": "Harry Potter and the Chamber of Secrets"
+ },
+ {
+  "slug": "azkaban",
+  "title": "Harry Potter ve Azkaban Tutsağı",
+  "author": "J.K. Rowling",
+  "year": 1999,
+  "aliases": [
+   "harry potter ve azkaban tutsagi",
+   "azkaban tutsagi",
+   "harry potter and the prisoner of azkaban",
+   "prisoner of azkaban"
+  ],
+  "original": "Harry Potter and the Prisoner of Azkaban"
+ },
+ {
+  "slug": "goldencompass",
+  "title": "Altın Pusula",
+  "author": "Philip Pullman",
+  "year": 1995,
+  "aliases": [
+   "altin pusula",
+   "kuzey isiklari",
+   "the golden compass",
+   "golden compass",
+   "northern lights"
+  ],
+  "original": "Northern Lights"
+ },
+ {
+  "slug": "earthsea",
+  "title": "Yerdeniz Büyücüsü",
+  "author": "Ursula K. Le Guin",
+  "year": 1968,
+  "aliases": [
+   "yerdeniz buyucusu",
+   "yerdeniz",
+   "a wizard of earthsea",
+   "wizard of earthsea",
+   "earthsea"
+  ],
+  "original": "A Wizard of Earthsea"
+ },
+ {
+  "slug": "enders",
+  "title": "Ender'in Oyunu",
+  "author": "Orson Scott Card",
+  "year": 1985,
+  "aliases": [
+   "enderin oyunu",
+   "ender in oyunu",
+   "enders game"
+  ],
+  "original": "Ender's Game"
+ },
+ {
+  "slug": "irobot",
+  "title": "Ben, Robot",
+  "author": "Isaac Asimov",
+  "year": 1950,
+  "aliases": [
+   "ben robot",
+   "i robot"
+  ],
+  "original": "I, Robot"
+ },
+ {
+  "slug": "2001",
+  "title": "2001: Bir Uzay Destanı",
+  "author": "Arthur C. Clarke",
+  "year": 1968,
+  "aliases": [
+   "2001 bir uzay destani",
+   "2001 uzay destani",
+   "2001",
+   "2001 a space odyssey"
+  ],
+  "original": "2001: A Space Odyssey"
+ },
+ {
+  "slug": "readyplayer",
+  "title": "Başlat: Ready Player One",
+  "author": "Ernest Cline",
+  "year": 2011,
+  "aliases": [
+   "ready player one",
+   "baslat ready player one",
+   "baslat"
+  ],
+  "original": "Ready Player One"
+ },
+ {
+  "slug": "girltattoo",
+  "title": "Ejderha Dövmeli Kız",
+  "author": "Stieg Larsson",
+  "year": 2005,
+  "aliases": [
+   "ejderha dovmeli kiz",
+   "the girl with the dragon tattoo",
+   "girl with the dragon tattoo",
+   "millennium"
+  ],
+  "original": "Män som hatar kvinnor"
+ },
+ {
+  "slug": "dayjackal",
+  "title": "Çakal",
+  "author": "Frederick Forsyth",
+  "year": 1971,
+  "aliases": [
+   "cakal",
+   "cakalin gunu",
+   "the day of the jackal",
+   "day of the jackal"
+  ],
+  "original": "The Day of the Jackal"
+ },
+ {
+  "slug": "casino",
+  "title": "Casino Royale",
+  "author": "Ian Fleming",
+  "year": 1953,
+  "aliases": [
+   "casino royale",
+   "james bond"
+  ]
+ },
+ {
+  "slug": "maltese",
+  "title": "Malta Şahini",
+  "author": "Dashiell Hammett",
+  "year": 1930,
+  "aliases": [
+   "malta sahini",
+   "the maltese falcon",
+   "maltese falcon"
+  ],
+  "original": "The Maltese Falcon"
+ },
+ {
+  "slug": "breakfast",
+  "title": "Tiffany'de Kahvaltı",
+  "author": "Truman Capote",
+  "year": 1958,
+  "aliases": [
+   "tiffanyde kahvalti",
+   "tiffany de kahvalti",
+   "breakfast at tiffanys"
+  ],
+  "original": "Breakfast at Tiffany's"
+ },
+ {
+  "slug": "gonewind",
+  "title": "Rüzgar Gibi Geçti",
+  "author": "Margaret Mitchell",
+  "year": 1936,
+  "aliases": [
+   "ruzgar gibi gecti",
+   "gone with the wind"
+  ],
+  "original": "Gone with the Wind"
+ },
+ {
+  "slug": "eastofeden",
+  "title": "Cennetin Doğusu",
+  "author": "John Steinbeck",
+  "year": 1952,
+  "aliases": [
+   "cennetin dogusu",
+   "east of eden"
+  ],
+  "original": "East of Eden"
+ },
+ {
+  "slug": "farewell",
+  "title": "Silahlara Veda",
+  "author": "Ernest Hemingway",
+  "year": 1929,
+  "aliases": [
+   "silahlara veda",
+   "a farewell to arms",
+   "farewell to arms"
+  ],
+  "original": "A Farewell to Arms"
+ },
+ {
+  "slug": "quiet",
+  "title": "Batı Cephesinde Yeni Bir Şey Yok",
+  "author": "Erich Maria Remarque",
+  "year": 1929,
+  "aliases": [
+   "bati cephesinde yeni bir sey yok",
+   "all quiet on the western front",
+   "im westen nichts neues"
+  ],
+  "original": "Im Westen nichts Neues"
+ },
+ {
+  "slug": "zorba",
+  "title": "Zorba",
+  "author": "Nikos Kazancakis",
+  "year": 1946,
+  "aliases": [
+   "zorba",
+   "zorba the greek",
+   "grek zorba"
+  ],
+  "original": "Βίος και πολιτεία του Αλέξη Ζορμπά"
+ },
+ {
+  "slug": "master",
+  "title": "Usta ile Margarita",
+  "author": "Mihail Bulgakov",
+  "year": 1967,
+  "aliases": [
+   "usta ile margarita",
+   "the master and margarita",
+   "master and margarita"
+  ],
+  "original": "Мастер и Маргарита"
+ },
+ {
+  "slug": "plague",
+  "title": "Veba",
+  "author": "Albert Camus",
+  "year": 1947,
+  "aliases": [
+   "veba",
+   "the plague",
+   "la peste"
+  ],
+  "original": "La Peste"
+ },
+ {
+  "slug": "choleralove",
+  "title": "Kolera Günlerinde Aşk",
+  "author": "Gabriel García Márquez",
+  "year": 1985,
+  "aliases": [
+   "kolera gunlerinde ask",
+   "love in the time of cholera",
+   "el amor en los tiempos del colera"
+  ],
+  "original": "El amor en los tiempos del cólera"
+ },
+ {
+  "slug": "housespirits",
+  "title": "Ruhlar Evi",
+  "author": "Isabel Allende",
+  "year": 1982,
+  "aliases": [
+   "ruhlar evi",
+   "the house of the spirits",
+   "la casa de los espiritus"
+  ],
+  "original": "La casa de los espíritus"
+ },
+ {
+  "slug": "kitesx",
+  "title": "Bin Muhteşem Güneş",
+  "author": "Khaled Hosseini",
+  "year": 2007,
+  "aliases": [
+   "bin muhtesem gunes",
+   "a thousand splendid suns"
+  ],
+  "original": "A Thousand Splendid Suns"
+ },
+ {
+  "slug": "memoirs",
+  "title": "Bir Geyşanın Anıları",
+  "author": "Arthur Golden",
+  "year": 1997,
+  "aliases": [
+   "bir geysanin anilari",
+   "geysanin anilari",
+   "memoirs of a geisha"
+  ],
+  "original": "Memoirs of a Geisha"
+ },
+ {
+  "slug": "outlander",
+  "title": "Yabancı (Outlander)",
+  "author": "Diana Gabaldon",
+  "year": 1991,
+  "aliases": [
+   "outlander",
+   "yabanci outlander"
+  ],
+  "original": "Outlander"
+ },
+ {
+  "slug": "fiftyshades",
+  "title": "Grinin Elli Tonu",
+  "author": "E.L. James",
+  "year": 2011,
+  "aliases": [
+   "grinin elli tonu",
+   "fifty shades of grey",
+   "50 shades of grey"
+  ],
+  "original": "Fifty Shades of Grey"
+ },
+ {
+  "slug": "percy",
+  "title": "Percy Jackson: Şimşek Hırsızı",
+  "author": "Rick Riordan",
+  "year": 2005,
+  "aliases": [
+   "percy jackson",
+   "simsek hirsizi",
+   "percy jackson simsek hirsizi",
+   "the lightning thief",
+   "lightning thief"
+  ],
+  "original": "The Lightning Thief"
+ },
+ {
+  "slug": "coraline",
+  "title": "Coraline",
+  "author": "Neil Gaiman",
+  "year": 2002,
+  "aliases": [
+   "coraline"
+  ]
+ },
+ {
+  "slug": "americangods",
+  "title": "Amerikan Tanrıları",
+  "author": "Neil Gaiman",
+  "year": 2001,
+  "aliases": [
+   "amerikan tanrilari",
+   "american gods"
+  ],
+  "original": "American Gods"
+ },
+ {
+  "slug": "fightclub",
+  "title": "Dövüş Kulübü",
+  "author": "Chuck Palahniuk",
+  "year": 1996,
+  "aliases": [
+   "dovus kulubu",
+   "fight club"
+  ],
+  "original": "Fight Club"
+ },
+ {
+  "slug": "trainspotting",
+  "title": "Trainspotting",
+  "author": "Irvine Welsh",
+  "year": 1993,
+  "aliases": [
+   "trainspotting"
+  ]
+ },
+ {
+  "slug": "callwild",
+  "title": "Vahşetin Çağrısı",
+  "author": "Jack London",
+  "year": 1903,
+  "aliases": [
+   "vahsetin cagrisi",
+   "the call of the wild",
+   "call of the wild"
+  ],
+  "original": "The Call of the Wild"
  }
 ]
