@@ -19,38 +19,1504 @@
   "Todd Phillips": "Amerikalı yönetmen (d. 1970). Felekten Bir Gece komedileriyle tanındı; Joker ile Venedik Film Festivali'nde Altın Aslan kazandı.",
   "Chris Buck, Jennifer Lee": "Karlar Ülkesi'nin yönetmenleri. Chris Buck (d. 1958) Tarzan'ı da yönetti; Jennifer Lee (d. 1971) Disney'de uzun metraj yöneten ilk kadın oldu ve sonra stüdyonun yaratıcı direktörü oldu.",
   "Jonathan Demme": "Amerikalı yönetmen (1944–2017). Kuzuların Sessizliği ile En İyi Yönetmen Oscar'ı kazandı; Philadelphia ve Talking Heads konser filmi Stop Making Sense de onun eseridir.",
-  "Frank Darabont": "Fransa doğumlu Amerikalı yönetmen ve senarist (d. 1959). Stephen King uyarlamalarında ustalaştı: Esaretin Bedeli, Yeşil Yol ve Sis. The Walking Dead dizisini de geliştirdi."
+  "Frank Darabont": "Fransa doğumlu Amerikalı yönetmen ve senarist (d. 1959). Stephen King uyarlamalarında ustalaştı: Esaretin Bedeli, Yeşil Yol ve Sis. The Walking Dead dizisini de geliştirdi.",
+  "Ron Clements, John Musker": "Disney'in efsanevi animasyon ikilisi (Clements d. 1953, Musker d. 1953). Küçük Deniz Kızı, Aladdin, Herkül ve Moana'yı birlikte yönettiler; Disney'in 1990'lardaki yeniden doğuşunu başlattılar.",
+  "Jean-Pierre Jeunet": "Fransız yönetmen (d. 1953). Masalsı renkleri ve tuhaf karakterleriyle tanınır; Delicatessen ve Amélie'yi çekti, Hollywood'da Yaratık 4'ü yönetti.",
+  "Çağan Irmak": "Türk yönetmen ve senarist (d. 1970). Duygusal aile dramalarıyla tanınır; Babam ve Oğlum Türkiye'de gişe rekoru kırdı. Bana Masal Anlatma ve Dedemin İnsanları da onun filmleridir.",
+  "Greta Gerwig": "Amerikalı yönetmen, senarist ve oyuncu (d. 1983). Lady Bird ve Küçük Kadınlar'dan sonra çektiği Barbie, bir kadın yönetmenin tek başına yönettiği en çok hasılat yapan film oldu.",
+  "Gary Trousdale, Kirk Wise": "Disney animatörleri (ikisi de d. 1960 civarı). Güzel ve Çirkin'i yönettiler; film En İyi Film Oscar'ına aday gösterilen ilk animasyon oldu. Sonra Notre Dame'ın Kamburu ve Atlantis'i çektiler.",
+  "Mel Gibson": "Amerika doğumlu, Avustralya'da yetişmiş oyuncu ve yönetmen (d. 1956). Mad Max ve Cehennem Silahı ile yıldız oldu; Cesur Yürek ile En İyi Film ve En İyi Yönetmen Oscar'larını kazandı.",
+  "Wes Anderson": "Amerikalı yönetmen (d. 1969). Simetrik kadrajları, pastel renkleri ve kendine has mizahıyla hemen tanınır; Tenenbaum Ailesi, Fantastik Bay Tilki ve Büyük Budapeşte Oteli'ni çekti.",
+  "Michael Curtiz": "Macar asıllı Hollywood yönetmeni (1886–1962). 170'ten fazla film çekti; Robin Hood'un Maceraları ve Kazablanka ile tanınır, Kazablanka ona En İyi Yönetmen Oscar'ı getirdi.",
+  "Lee Unkrich": "Amerikalı Pixar yönetmeni (d. 1967). Oyuncak Hikayesi'nin kurgucusu olarak başladı; Oyuncak Hikayesi 3 ve Coco ile iki kez En İyi Animasyon Oscar'ı kazandı.",
+  "Peter Weir": "Avustralyalı yönetmen (d. 1944). Hanging Rock'ta Piknik ile ün kazandı; Hollywood'da Ölü Ozanlar Derneği, Truman Show ve Master and Commander'ı çekti.",
+  "John McTiernan": "Amerikalı yönetmen (d. 1951). 1980'lerin aksiyon sinemasını şekillendirdi: Predator, Zor Ölüm ve Kızıl Ekim'i Avlamak onun filmleridir.",
+  "Denis Villeneuve": "Kanadalı yönetmen (d. 1967). Geliş, Blade Runner 2049 ve iki bölümlük Dune ile görkemli bilimkurgunun günümüzdeki en önemli ustası sayılır.",
+  "Irvin Kershner": "Amerikalı yönetmen (1923–2010). George Lucas'ın film okulundaki hocasıydı; Star Wars serisinin en iyisi sayılan İmparatorluğun Saldırısı'nı yönetti.",
+  "Anthony ve Joe Russo": "Amerikalı yönetmen kardeşler (Anthony d. 1970, Joe d. 1971). Komedi dizilerinden gelip Marvel'ın Kaptan Amerika ve Yenilmezler filmlerini çektiler; Son Oyun bir dönem tüm zamanların en çok hasılat yapan filmi oldu.",
+  "Yavuz Turgul": "Türk yönetmen ve senarist (d. 1946). Muhsin Bey, Eşkıya ve Gönül Yarası gibi filmleriyle Türk sinemasının ustalarındandır; Eşkıya 1990'larda Türk filmlerine seyirciyi geri döndürdü.",
+  "William Friedkin": "Amerikalı yönetmen (1935–2023). Kanunun Kuvveti ile En İyi Yönetmen Oscar'ı kazandı; Şeytan ise tüm zamanların en korkutucu filmlerinden biri sayılır.",
+  "David Fincher": "Amerikalı yönetmen (d. 1962). Karanlık ve titiz gerilimleriyle tanınır: Yedi, Dövüş Kulübü, Zodiac, Sosyal Ağ ve Kayıp Kız onun filmleridir.",
+  "Martin Scorsese": "Amerikalı yönetmen (d. 1942). New York'un sokaklarını, mafyayı ve suçluluk duygusunu anlatan filmleriyle sinemanın yaşayan efsanelerinden; Köstebek ile En İyi Yönetmen Oscar'ı kazandı.",
+  "Ömer Faruk Sorak": "Türk yönetmen ve görüntü yönetmeni (d. 1964). Vizontele, G.O.R.A., Sınav ve Eyyvah Eyvah gibi gişe filmlerini çekti; Cem Yılmaz ve Yılmaz Erdoğan'la uzun yıllar çalıştı.",
+  "Randal Kleiser": "Amerikalı yönetmen (d. 1946). Grease ile müzikal tarihinin en çok kazanan filmlerinden birini çekti; Mavi Göl de onun filmidir.",
+  "Ertem Eğilmez": "Türk yönetmen ve yapımcı (1929–1989). Arzu Film'in kurucusu; Hababam Sınıfı, Süt Kardeşler, Neşeli Günler ve Aile Şerefi gibi Yeşilçam'ın en sevilen komedilerini çekti.",
+  "Chris Columbus": "Amerikalı yönetmen (d. 1958). Aile filmlerinin ustası: Evde Tek Başına, Mrs. Doubtfire ile ilk iki Harry Potter filmini yönetti, Gremlins'in senaryosunu yazdı.",
+  "Brad Bird": "Amerikalı animasyon yönetmeni (d. 1957). Simpsonlar'da çalıştı, Demir Dev'i çekti; Pixar'da İnanılmaz Aile ve Ratatuy ile iki En İyi Animasyon Oscar'ı kazandı.",
+  "Pete Docter": "Amerikalı Pixar yönetmeni (d. 1968). Sevimli Canavarlar, Yukarı Bak, Ters Yüz ve Soul'u yönetti; üç kez Oscar kazandı ve bugün Pixar'ın yaratıcı direktörüdür.",
+  "Jon Favreau": "Amerikalı yönetmen ve oyuncu (d. 1966). Demir Adam ile Marvel Sinematik Evreni'ni başlattı; Orman Çocuğu ve Aslan Kral'ın yeni versiyonlarını, The Mandalorian dizisini de yaptı.",
+  "Merian C. Cooper, Ernest B. Schoedsack": "Amerikalı yapımcı-yönetmen ikilisi (Cooper 1893–1973, Schoedsack 1893–1979). Belgesel çekerek dünyayı dolaşan iki macera insanı, King Kong ile sinema tarihinin ilk dev canavar filmini yarattı.",
+  "Damien Chazelle": "Fransız-Amerikalı yönetmen (d. 1985). Caz tutkusunu Whiplash ve Aşıklar Şehri'ne taşıdı; Aşıklar Şehri ile 32 yaşında En İyi Yönetmen Oscar'ını kazanan en genç kişi oldu.",
+  "Joel ve Ethan Coen": "Amerikalı yönetmen kardeşler (Joel d. 1954, Ethan d. 1957). Kara mizahlı suç filmleriyle tanınırlar: Fargo, Büyük Lebowski ve İhtiyarlara Yer Yok onların filmleridir.",
+  "Luc Besson": "Fransız yönetmen (d. 1959). Hızlı tempolu, şık aksiyon filmleriyle tanınır: Nikita, Sevginin Gücü (Léon), Beşinci Element ve Lucy'yi çekti.",
+  "Roberto Benigni": "İtalyan oyuncu ve yönetmen (d. 1952). Holokost'u bir babanın oğluna oyun gibi anlattığı Hayat Güzeldir ile En İyi Erkek Oyuncu Oscar'ını kazandı; ödülü koltukların üstünden yürüyerek almaya gitti.",
+  "Peter Jackson": "Yeni Zelandalı yönetmen (d. 1961). Yüzüklerin Efendisi üçlemesini ülkesinde çekti; son film On Bir Oscar kazanarak rekor kırdı. Hobbit üçlemesini ve King Kong'u da yönetti.",
+  "Fritz Lang": "Avusturya doğumlu Alman yönetmen (1890–1976). Dışavurumcu sinemanın ustası; Metropolis ve M ile bilimkurgu ve gerilim türlerini kurdu, Nazilerden kaçıp Hollywood'da çalıştı.",
+  "Charlie Chaplin": "İngiliz oyuncu, yönetmen ve besteci (1889–1977). Melon şapkalı, bastonlu \"Şarlo\" karakteriyle sessiz sinemanın en büyük yıldızı oldu; Asri Zamanlar ve Büyük Diktatör onun başyapıtlarıdır.",
+  "Guillermo del Toro": "Meksikalı yönetmen (d. 1964). Masalları ve canavarları şiirsel bir dille anlatır; Pan'ın Labirenti ile üç Oscar kazandı, Suyun Sesi ile En İyi Film ve Yönetmen ödüllerini aldı.",
+  "Bong Joon-ho": "Güney Koreli yönetmen (d. 1969). Sınıf farklarını kara mizahla anlatır; Parazit, En İyi Film Oscar'ını kazanan ilk yabancı dilde film oldu ve Cannes'da Altın Palmiye aldı.",
+  "John G. Avildsen": "Amerikalı yönetmen (1935–2017). Düşük bütçeli Rocky ile En İyi Yönetmen Oscar'ını kazandı; Karate Kid serisini de o çekti.",
+  "Tim Burton": "Amerikalı yönetmen (d. 1958). Gotik ve masalsı dünyalarıyla tanınır: Batman, Makas Eller, Noel Gecesi Kabusu (yapımcı), Charlie'nin Çikolata Fabrikası ve Wednesday dizisi onundur.",
+  "M. Night Shyamalan": "Hindistan doğumlu Amerikalı yönetmen (d. 1970). Sonu şaşırtan gerilimleriyle ünlüdür; Altıncı His'in son sahnesi sinema tarihinin en ünlü sürprizlerinden biridir.",
+  "David Hand": "Amerikalı animatör ve yönetmen (1900–1986). Disney'in ilk uzun animasyon filmi Pamuk Prenses ve Yedi Cüceler'in yönetmenliğini yaptı; Bambi'nin de yönetmeniydi.",
+  "Robert Wise": "Amerikalı yönetmen (1914–2005). Yurttaş Kane'in kurgucusuydu; Batı Yakasının Hikâyesi ve Neşeli Günler ile iki kez En İyi Film ve Yönetmen Oscar'ı kazandı.",
+  "Sam Raimi": "Amerikalı yönetmen (d. 1959). Korku klasiği Şeytanın Ölüsü ile başladı; Tobey Maguire'lı Örümcek Adam üçlemesiyle süper kahraman filmlerinin modern çağını açtı.",
+  "Hayao Miyazaki": "Japon animasyon ustası (d. 1941). Studio Ghibli'nin kurucularından; elle çizilmiş, doğa ve uçma tutkusuyla dolu filmleri dünyayı büyüledi. Ruhların Kaçışı ve Çocuk ile Balıkçıl ile Oscar kazandı.",
+  "Blake Edwards": "Amerikalı yönetmen (1922–2010). Komedi ustası; Pembe Panter serisini ve Tiffany'de Kahvaltı'yı çekti.",
+  "Tony Scott": "İngiliz yönetmen (1944–2012), Ridley Scott'ın kardeşi. Hızlı kurgulu, parlak renkli aksiyon filmleriyle tanınır: Top Gun, Kızıl Tehlike, Düşman Devlet.",
+  "Yılmaz Erdoğan, Ömer Faruk Sorak": "Yılmaz Erdoğan (d. 1967) Hakkâri doğumlu şair, oyuncu ve yönetmen; kendi çocukluğundan esinlendiği Vizontele'yi görüntü yönetmeni Ömer Faruk Sorak'la (d. 1964) birlikte yönetti. Film Türk sinemasında gişe rekoru kırdı."
  },
  "cast": {
-  "starwars": [["Mark Hamill","Luke Skywalker"],["Harrison Ford","Han Solo"],["Carrie Fisher","Prenses Leia"],["Alec Guinness","Obi-Wan Kenobi"]],
-  "jaws": [["Roy Scheider","Şerif Brody"],["Robert Shaw","Quint"],["Richard Dreyfuss","Matt Hooper"]],
-  "titanic": [["Leonardo DiCaprio","Jack Dawson"],["Kate Winslet","Rose DeWitt Bukater"],["Billy Zane","Cal Hockley"],["Kathy Bates","Molly Brown"]],
-  "matrix": [["Keanu Reeves","Neo"],["Laurence Fishburne","Morpheus"],["Carrie-Anne Moss","Trinity"],["Hugo Weaving","Ajan Smith"]],
-  "jurassicpark": [["Sam Neill","Dr. Alan Grant"],["Laura Dern","Dr. Ellie Sattler"],["Jeff Goldblum","Dr. Ian Malcolm"],["Richard Attenborough","John Hammond"]],
-  "backtofuture": [["Michael J. Fox","Marty McFly"],["Christopher Lloyd","Doc Brown"],["Lea Thompson","Lorraine Baines"],["Crispin Glover","George McFly"]],
-  "et": [["Henry Thomas","Elliott"],["Drew Barrymore","Gertie"],["Dee Wallace","Mary"],["Peter Coyote","Keys"]],
-  "lionking": [["Matthew Broderick","Simba (ses)"],["Jeremy Irons","Scar (ses)"],["James Earl Jones","Mufasa (ses)"],["Nathan Lane","Timon (ses)"]],
-  "pulpfiction": [["John Travolta","Vincent Vega"],["Samuel L. Jackson","Jules Winnfield"],["Uma Thurman","Mia Wallace"],["Bruce Willis","Butch Coolidge"]],
-  "darkknight": [["Christian Bale","Batman / Bruce Wayne"],["Heath Ledger","Joker"],["Aaron Eckhart","Harvey Dent"],["Gary Oldman","Gordon"]],
-  "forrestgump": [["Tom Hanks","Forrest Gump"],["Robin Wright","Jenny"],["Gary Sinise","Teğmen Dan"],["Sally Field","Bayan Gump"]],
-  "inception": [["Leonardo DiCaprio","Cobb"],["Joseph Gordon-Levitt","Arthur"],["Elliot Page","Ariadne"],["Tom Hardy","Eames"]],
-  "avatar": [["Sam Worthington","Jake Sully"],["Zoe Saldaña","Neytiri"],["Sigourney Weaver","Dr. Grace Augustine"],["Stephen Lang","Albay Quaritch"]],
-  "toystory": [["Tom Hanks","Woody (ses)"],["Tim Allen","Buzz Lightyear (ses)"],["Don Rickles","Bay Patates Kafa (ses)"]],
-  "pirates": [["Johnny Depp","Kaptan Jack Sparrow"],["Orlando Bloom","Will Turner"],["Keira Knightley","Elizabeth Swann"],["Geoffrey Rush","Barbossa"]],
-  "interstellar": [["Matthew McConaughey","Cooper"],["Anne Hathaway","Brand"],["Jessica Chastain","Murph"],["Michael Caine","Profesör Brand"]],
-  "shrek": [["Mike Myers","Shrek (ses)"],["Eddie Murphy","Eşek (ses)"],["Cameron Diaz","Prenses Fiona (ses)"],["John Lithgow","Lord Farquaad (ses)"]],
-  "nemo": [["Albert Brooks","Marlin (ses)"],["Ellen DeGeneres","Dory (ses)"],["Alexander Gould","Nemo (ses)"],["Willem Dafoe","Gill (ses)"]],
-  "shining": [["Jack Nicholson","Jack Torrance"],["Shelley Duvall","Wendy Torrance"],["Danny Lloyd","Danny Torrance"],["Scatman Crothers","Dick Hallorann"]],
-  "psycho": [["Anthony Perkins","Norman Bates"],["Janet Leigh","Marion Crane"],["Vera Miles","Lila Crane"],["John Gavin","Sam Loomis"]],
-  "ghostbusters": [["Bill Murray","Peter Venkman"],["Dan Aykroyd","Ray Stantz"],["Harold Ramis","Egon Spengler"],["Sigourney Weaver","Dana Barrett"]],
-  "raiders": [["Harrison Ford","Indiana Jones"],["Karen Allen","Marion Ravenwood"],["Paul Freeman","Belloq"],["John Rhys-Davies","Sallah"]],
-  "terminator2": [["Arnold Schwarzenegger","Terminatör"],["Linda Hamilton","Sarah Connor"],["Edward Furlong","John Connor"],["Robert Patrick","T-1000"]],
-  "alien": [["Sigourney Weaver","Ripley"],["Tom Skerritt","Dallas"],["John Hurt","Kane"],["Ian Holm","Ash"]],
-  "gladiator": [["Russell Crowe","Maximus"],["Joaquin Phoenix","Commodus"],["Connie Nielsen","Lucilla"],["Oliver Reed","Proximo"]],
-  "joker": [["Joaquin Phoenix","Arthur Fleck / Joker"],["Robert De Niro","Murray Franklin"],["Zazie Beetz","Sophie"]],
-  "frozen": [["Kristen Bell","Anna (ses)"],["Idina Menzel","Elsa (ses)"],["Jonathan Groff","Kristoff (ses)"],["Josh Gad","Olaf (ses)"]],
-  "silencelambs": [["Jodie Foster","Clarice Starling"],["Anthony Hopkins","Dr. Hannibal Lecter"],["Scott Glenn","Jack Crawford"],["Ted Levine","Buffalo Bill"]],
-  "shawshank": [["Tim Robbins","Andy Dufresne"],["Morgan Freeman","Ellis \"Red\" Redding"],["Bob Gunton","Müdür Norton"],["Clancy Brown","Hadley"]]
+  "starwars": [
+   [
+    "Mark Hamill",
+    "Luke Skywalker"
+   ],
+   [
+    "Harrison Ford",
+    "Han Solo"
+   ],
+   [
+    "Carrie Fisher",
+    "Prenses Leia"
+   ],
+   [
+    "Alec Guinness",
+    "Obi-Wan Kenobi"
+   ]
+  ],
+  "jaws": [
+   [
+    "Roy Scheider",
+    "Şerif Brody"
+   ],
+   [
+    "Robert Shaw",
+    "Quint"
+   ],
+   [
+    "Richard Dreyfuss",
+    "Matt Hooper"
+   ]
+  ],
+  "titanic": [
+   [
+    "Leonardo DiCaprio",
+    "Jack Dawson"
+   ],
+   [
+    "Kate Winslet",
+    "Rose DeWitt Bukater"
+   ],
+   [
+    "Billy Zane",
+    "Cal Hockley"
+   ],
+   [
+    "Kathy Bates",
+    "Molly Brown"
+   ]
+  ],
+  "matrix": [
+   [
+    "Keanu Reeves",
+    "Neo"
+   ],
+   [
+    "Laurence Fishburne",
+    "Morpheus"
+   ],
+   [
+    "Carrie-Anne Moss",
+    "Trinity"
+   ],
+   [
+    "Hugo Weaving",
+    "Ajan Smith"
+   ]
+  ],
+  "jurassicpark": [
+   [
+    "Sam Neill",
+    "Dr. Alan Grant"
+   ],
+   [
+    "Laura Dern",
+    "Dr. Ellie Sattler"
+   ],
+   [
+    "Jeff Goldblum",
+    "Dr. Ian Malcolm"
+   ],
+   [
+    "Richard Attenborough",
+    "John Hammond"
+   ]
+  ],
+  "backtofuture": [
+   [
+    "Michael J. Fox",
+    "Marty McFly"
+   ],
+   [
+    "Christopher Lloyd",
+    "Doc Brown"
+   ],
+   [
+    "Lea Thompson",
+    "Lorraine Baines"
+   ],
+   [
+    "Crispin Glover",
+    "George McFly"
+   ]
+  ],
+  "et": [
+   [
+    "Henry Thomas",
+    "Elliott"
+   ],
+   [
+    "Drew Barrymore",
+    "Gertie"
+   ],
+   [
+    "Dee Wallace",
+    "Mary"
+   ],
+   [
+    "Peter Coyote",
+    "Keys"
+   ]
+  ],
+  "lionking": [
+   [
+    "Matthew Broderick",
+    "Simba (ses)"
+   ],
+   [
+    "Jeremy Irons",
+    "Scar (ses)"
+   ],
+   [
+    "James Earl Jones",
+    "Mufasa (ses)"
+   ],
+   [
+    "Nathan Lane",
+    "Timon (ses)"
+   ]
+  ],
+  "pulpfiction": [
+   [
+    "John Travolta",
+    "Vincent Vega"
+   ],
+   [
+    "Samuel L. Jackson",
+    "Jules Winnfield"
+   ],
+   [
+    "Uma Thurman",
+    "Mia Wallace"
+   ],
+   [
+    "Bruce Willis",
+    "Butch Coolidge"
+   ]
+  ],
+  "darkknight": [
+   [
+    "Christian Bale",
+    "Batman / Bruce Wayne"
+   ],
+   [
+    "Heath Ledger",
+    "Joker"
+   ],
+   [
+    "Aaron Eckhart",
+    "Harvey Dent"
+   ],
+   [
+    "Gary Oldman",
+    "Gordon"
+   ]
+  ],
+  "forrestgump": [
+   [
+    "Tom Hanks",
+    "Forrest Gump"
+   ],
+   [
+    "Robin Wright",
+    "Jenny"
+   ],
+   [
+    "Gary Sinise",
+    "Teğmen Dan"
+   ],
+   [
+    "Sally Field",
+    "Bayan Gump"
+   ]
+  ],
+  "inception": [
+   [
+    "Leonardo DiCaprio",
+    "Cobb"
+   ],
+   [
+    "Joseph Gordon-Levitt",
+    "Arthur"
+   ],
+   [
+    "Elliot Page",
+    "Ariadne"
+   ],
+   [
+    "Tom Hardy",
+    "Eames"
+   ]
+  ],
+  "avatar": [
+   [
+    "Sam Worthington",
+    "Jake Sully"
+   ],
+   [
+    "Zoe Saldaña",
+    "Neytiri"
+   ],
+   [
+    "Sigourney Weaver",
+    "Dr. Grace Augustine"
+   ],
+   [
+    "Stephen Lang",
+    "Albay Quaritch"
+   ]
+  ],
+  "toystory": [
+   [
+    "Tom Hanks",
+    "Woody (ses)"
+   ],
+   [
+    "Tim Allen",
+    "Buzz Lightyear (ses)"
+   ],
+   [
+    "Don Rickles",
+    "Bay Patates Kafa (ses)"
+   ]
+  ],
+  "pirates": [
+   [
+    "Johnny Depp",
+    "Kaptan Jack Sparrow"
+   ],
+   [
+    "Orlando Bloom",
+    "Will Turner"
+   ],
+   [
+    "Keira Knightley",
+    "Elizabeth Swann"
+   ],
+   [
+    "Geoffrey Rush",
+    "Barbossa"
+   ]
+  ],
+  "interstellar": [
+   [
+    "Matthew McConaughey",
+    "Cooper"
+   ],
+   [
+    "Anne Hathaway",
+    "Brand"
+   ],
+   [
+    "Jessica Chastain",
+    "Murph"
+   ],
+   [
+    "Michael Caine",
+    "Profesör Brand"
+   ]
+  ],
+  "shrek": [
+   [
+    "Mike Myers",
+    "Shrek (ses)"
+   ],
+   [
+    "Eddie Murphy",
+    "Eşek (ses)"
+   ],
+   [
+    "Cameron Diaz",
+    "Prenses Fiona (ses)"
+   ],
+   [
+    "John Lithgow",
+    "Lord Farquaad (ses)"
+   ]
+  ],
+  "nemo": [
+   [
+    "Albert Brooks",
+    "Marlin (ses)"
+   ],
+   [
+    "Ellen DeGeneres",
+    "Dory (ses)"
+   ],
+   [
+    "Alexander Gould",
+    "Nemo (ses)"
+   ],
+   [
+    "Willem Dafoe",
+    "Gill (ses)"
+   ]
+  ],
+  "shining": [
+   [
+    "Jack Nicholson",
+    "Jack Torrance"
+   ],
+   [
+    "Shelley Duvall",
+    "Wendy Torrance"
+   ],
+   [
+    "Danny Lloyd",
+    "Danny Torrance"
+   ],
+   [
+    "Scatman Crothers",
+    "Dick Hallorann"
+   ]
+  ],
+  "psycho": [
+   [
+    "Anthony Perkins",
+    "Norman Bates"
+   ],
+   [
+    "Janet Leigh",
+    "Marion Crane"
+   ],
+   [
+    "Vera Miles",
+    "Lila Crane"
+   ],
+   [
+    "John Gavin",
+    "Sam Loomis"
+   ]
+  ],
+  "ghostbusters": [
+   [
+    "Bill Murray",
+    "Peter Venkman"
+   ],
+   [
+    "Dan Aykroyd",
+    "Ray Stantz"
+   ],
+   [
+    "Harold Ramis",
+    "Egon Spengler"
+   ],
+   [
+    "Sigourney Weaver",
+    "Dana Barrett"
+   ]
+  ],
+  "raiders": [
+   [
+    "Harrison Ford",
+    "Indiana Jones"
+   ],
+   [
+    "Karen Allen",
+    "Marion Ravenwood"
+   ],
+   [
+    "Paul Freeman",
+    "Belloq"
+   ],
+   [
+    "John Rhys-Davies",
+    "Sallah"
+   ]
+  ],
+  "terminator2": [
+   [
+    "Arnold Schwarzenegger",
+    "Terminatör"
+   ],
+   [
+    "Linda Hamilton",
+    "Sarah Connor"
+   ],
+   [
+    "Edward Furlong",
+    "John Connor"
+   ],
+   [
+    "Robert Patrick",
+    "T-1000"
+   ]
+  ],
+  "alien": [
+   [
+    "Sigourney Weaver",
+    "Ripley"
+   ],
+   [
+    "Tom Skerritt",
+    "Dallas"
+   ],
+   [
+    "John Hurt",
+    "Kane"
+   ],
+   [
+    "Ian Holm",
+    "Ash"
+   ]
+  ],
+  "gladiator": [
+   [
+    "Russell Crowe",
+    "Maximus"
+   ],
+   [
+    "Joaquin Phoenix",
+    "Commodus"
+   ],
+   [
+    "Connie Nielsen",
+    "Lucilla"
+   ],
+   [
+    "Oliver Reed",
+    "Proximo"
+   ]
+  ],
+  "joker": [
+   [
+    "Joaquin Phoenix",
+    "Arthur Fleck / Joker"
+   ],
+   [
+    "Robert De Niro",
+    "Murray Franklin"
+   ],
+   [
+    "Zazie Beetz",
+    "Sophie"
+   ]
+  ],
+  "frozen": [
+   [
+    "Kristen Bell",
+    "Anna (ses)"
+   ],
+   [
+    "Idina Menzel",
+    "Elsa (ses)"
+   ],
+   [
+    "Jonathan Groff",
+    "Kristoff (ses)"
+   ],
+   [
+    "Josh Gad",
+    "Olaf (ses)"
+   ]
+  ],
+  "silencelambs": [
+   [
+    "Jodie Foster",
+    "Clarice Starling"
+   ],
+   [
+    "Anthony Hopkins",
+    "Dr. Hannibal Lecter"
+   ],
+   [
+    "Scott Glenn",
+    "Jack Crawford"
+   ],
+   [
+    "Ted Levine",
+    "Buffalo Bill"
+   ]
+  ],
+  "shawshank": [
+   [
+    "Tim Robbins",
+    "Andy Dufresne"
+   ],
+   [
+    "Morgan Freeman",
+    "Ellis \"Red\" Redding"
+   ],
+   [
+    "Bob Gunton",
+    "Müdür Norton"
+   ],
+   [
+    "Clancy Brown",
+    "Hadley"
+   ]
+  ],
+  "aladdin": [
+   [
+    "Scott Weinger",
+    "Aladdin (ses)"
+   ],
+   [
+    "Robin Williams",
+    "Cin (ses)"
+   ],
+   [
+    "Linda Larkin",
+    "Prenses Yasemin (ses)"
+   ],
+   [
+    "Jonathan Freeman",
+    "Cafer (ses)"
+   ]
+  ],
+  "amelie": [
+   [
+    "Audrey Tautou",
+    "Amélie Poulain"
+   ],
+   [
+    "Mathieu Kassovitz",
+    "Nino Quincampoix"
+   ],
+   [
+    "Rufus",
+    "Raphaël Poulain"
+   ]
+  ],
+  "babamveoglum": [
+   [
+    "Fikret Kuşkan",
+    "Sadık"
+   ],
+   [
+    "Çetin Tekindor",
+    "Hüseyin"
+   ],
+   [
+    "Ege Tanman",
+    "Deniz"
+   ],
+   [
+    "Hümeyra",
+    "Nuriye"
+   ]
+  ],
+  "barbie": [
+   [
+    "Margot Robbie",
+    "Barbie"
+   ],
+   [
+    "Ryan Gosling",
+    "Ken"
+   ],
+   [
+    "America Ferrera",
+    "Gloria"
+   ]
+  ],
+  "beautybeast": [
+   [
+    "Paige O'Hara",
+    "Belle (ses)"
+   ],
+   [
+    "Robby Benson",
+    "Canavar (ses)"
+   ],
+   [
+    "Richard White",
+    "Gaston (ses)"
+   ]
+  ],
+  "bladerunner": [
+   [
+    "Harrison Ford",
+    "Rick Deckard"
+   ],
+   [
+    "Rutger Hauer",
+    "Roy Batty"
+   ],
+   [
+    "Sean Young",
+    "Rachael"
+   ]
+  ],
+  "braveheart": [
+   [
+    "Mel Gibson",
+    "William Wallace"
+   ],
+   [
+    "Sophie Marceau",
+    "Prenses Isabelle"
+   ],
+   [
+    "Patrick McGoohan",
+    "Kral I. Edward"
+   ]
+  ],
+  "budapest": [
+   [
+    "Ralph Fiennes",
+    "M. Gustave"
+   ],
+   [
+    "Tony Revolori",
+    "Zero Moustafa"
+   ],
+   [
+    "Saoirse Ronan",
+    "Agatha"
+   ]
+  ],
+  "casablanca": [
+   [
+    "Humphrey Bogart",
+    "Rick Blaine"
+   ],
+   [
+    "Ingrid Bergman",
+    "Ilsa Lund"
+   ],
+   [
+    "Paul Henreid",
+    "Victor Laszlo"
+   ],
+   [
+    "Claude Rains",
+    "Yüzbaşı Renault"
+   ]
+  ],
+  "clockwork": [
+   [
+    "Malcolm McDowell",
+    "Alex DeLarge"
+   ],
+   [
+    "Patrick Magee",
+    "Frank Alexander"
+   ],
+   [
+    "Michael Bates",
+    "Gardiyan Barnes"
+   ]
+  ],
+  "coco": [
+   [
+    "Anthony Gonzalez",
+    "Miguel (ses)"
+   ],
+   [
+    "Gael García Bernal",
+    "Héctor (ses)"
+   ],
+   [
+    "Benjamin Bratt",
+    "Ernesto de la Cruz (ses)"
+   ]
+  ],
+  "deadpoets": [
+   [
+    "Robin Williams",
+    "John Keating"
+   ],
+   [
+    "Ethan Hawke",
+    "Todd Anderson"
+   ],
+   [
+    "Robert Sean Leonard",
+    "Neil Perry"
+   ]
+  ],
+  "diehard": [
+   [
+    "Bruce Willis",
+    "John McClane"
+   ],
+   [
+    "Alan Rickman",
+    "Hans Gruber"
+   ],
+   [
+    "Bonnie Bedelia",
+    "Holly Gennero"
+   ]
+  ],
+  "dune": [
+   [
+    "Timothée Chalamet",
+    "Paul Atreides"
+   ],
+   [
+    "Rebecca Ferguson",
+    "Leydi Jessica"
+   ],
+   [
+    "Oscar Isaac",
+    "Dük Leto Atreides"
+   ],
+   [
+    "Zendaya",
+    "Chani"
+   ]
+  ],
+  "empire": [
+   [
+    "Mark Hamill",
+    "Luke Skywalker"
+   ],
+   [
+    "Harrison Ford",
+    "Han Solo"
+   ],
+   [
+    "Carrie Fisher",
+    "Prenses Leia"
+   ],
+   [
+    "Billy Dee Williams",
+    "Lando Calrissian"
+   ]
+  ],
+  "endgame": [
+   [
+    "Robert Downey Jr.",
+    "Tony Stark / Iron Man"
+   ],
+   [
+    "Chris Evans",
+    "Steve Rogers / Kaptan Amerika"
+   ],
+   [
+    "Scarlett Johansson",
+    "Natasha Romanoff / Kara Dul"
+   ],
+   [
+    "Chris Hemsworth",
+    "Thor"
+   ]
+  ],
+  "eskiya": [
+   [
+    "Şener Şen",
+    "Baran"
+   ],
+   [
+    "Uğur Yücel",
+    "Cumali"
+   ],
+   [
+    "Yeşim Salkım",
+    "Emel"
+   ]
+  ],
+  "exorcist": [
+   [
+    "Ellen Burstyn",
+    "Chris MacNeil"
+   ],
+   [
+    "Linda Blair",
+    "Regan MacNeil"
+   ],
+   [
+    "Max von Sydow",
+    "Peder Merrin"
+   ],
+   [
+    "Jason Miller",
+    "Peder Karras"
+   ]
+  ],
+  "fightclub": [
+   [
+    "Brad Pitt",
+    "Tyler Durden"
+   ],
+   [
+    "Edward Norton",
+    "Anlatıcı"
+   ],
+   [
+    "Helena Bonham Carter",
+    "Marla Singer"
+   ]
+  ],
+  "goodfellas": [
+   [
+    "Ray Liotta",
+    "Henry Hill"
+   ],
+   [
+    "Robert De Niro",
+    "Jimmy Conway"
+   ],
+   [
+    "Joe Pesci",
+    "Tommy DeVito"
+   ]
+  ],
+  "gora": [
+   [
+    "Cem Yılmaz",
+    "Arif / Komutan Logar"
+   ],
+   [
+    "Özge Özberk",
+    "Ceku"
+   ],
+   [
+    "Rasim Öztekin",
+    "Bob Marley Faruk"
+   ],
+   [
+    "Şafak Sezer",
+    "Kuyt"
+   ]
+  ],
+  "grease": [
+   [
+    "John Travolta",
+    "Danny Zuko"
+   ],
+   [
+    "Olivia Newton-John",
+    "Sandy Olsson"
+   ],
+   [
+    "Stockard Channing",
+    "Betty Rizzo"
+   ]
+  ],
+  "greenmile": [
+   [
+    "Tom Hanks",
+    "Paul Edgecomb"
+   ],
+   [
+    "Michael Clarke Duncan",
+    "John Coffey"
+   ],
+   [
+    "David Morse",
+    "Brutus Howell"
+   ]
+  ],
+  "hababam": [
+   [
+    "Münir Özkul",
+    "Mahmut Hoca"
+   ],
+   [
+    "Kemal Sunal",
+    "İnek Şaban"
+   ],
+   [
+    "Tarık Akan",
+    "Damat Ferit"
+   ],
+   [
+    "Halit Akçatepe",
+    "Güdük Necmi"
+   ]
+  ],
+  "homealone": [
+   [
+    "Macaulay Culkin",
+    "Kevin McCallister"
+   ],
+   [
+    "Joe Pesci",
+    "Harry"
+   ],
+   [
+    "Daniel Stern",
+    "Marv"
+   ]
+  ],
+  "incredibles": [
+   [
+    "Craig T. Nelson",
+    "Bay İnanılmaz (ses)"
+   ],
+   [
+    "Holly Hunter",
+    "Elastikkız (ses)"
+   ],
+   [
+    "Samuel L. Jackson",
+    "Frozone (ses)"
+   ]
+  ],
+  "insideout": [
+   [
+    "Amy Poehler",
+    "Neşe (ses)"
+   ],
+   [
+    "Phyllis Smith",
+    "Üzüntü (ses)"
+   ],
+   [
+    "Lewis Black",
+    "Öfke (ses)"
+   ]
+  ],
+  "ironman": [
+   [
+    "Robert Downey Jr.",
+    "Tony Stark"
+   ],
+   [
+    "Gwyneth Paltrow",
+    "Pepper Potts"
+   ],
+   [
+    "Jeff Bridges",
+    "Obadiah Stane"
+   ]
+  ],
+  "killbill": [
+   [
+    "Uma Thurman",
+    "Gelin"
+   ],
+   [
+    "Lucy Liu",
+    "O-Ren Ishii"
+   ],
+   [
+    "Vivica A. Fox",
+    "Vernita Green"
+   ],
+   [
+    "David Carradine",
+    "Bill"
+   ]
+  ],
+  "kingkong": [
+   [
+    "Fay Wray",
+    "Ann Darrow"
+   ],
+   [
+    "Robert Armstrong",
+    "Carl Denham"
+   ],
+   [
+    "Bruce Cabot",
+    "Jack Driscoll"
+   ]
+  ],
+  "lalaland": [
+   [
+    "Ryan Gosling",
+    "Sebastian"
+   ],
+   [
+    "Emma Stone",
+    "Mia"
+   ],
+   [
+    "John Legend",
+    "Keith"
+   ]
+  ],
+  "lebowski": [
+   [
+    "Jeff Bridges",
+    "Jeffrey \"The Dude\" Lebowski"
+   ],
+   [
+    "John Goodman",
+    "Walter Sobchak"
+   ],
+   [
+    "Julianne Moore",
+    "Maude Lebowski"
+   ],
+   [
+    "Steve Buscemi",
+    "Donny"
+   ]
+  ],
+  "leon": [
+   [
+    "Jean Reno",
+    "Léon"
+   ],
+   [
+    "Natalie Portman",
+    "Mathilda"
+   ],
+   [
+    "Gary Oldman",
+    "Norman Stansfield"
+   ]
+  ],
+  "lifeisbeautiful": [
+   [
+    "Roberto Benigni",
+    "Guido Orefice"
+   ],
+   [
+    "Nicoletta Braschi",
+    "Dora"
+   ],
+   [
+    "Giorgio Cantarini",
+    "Giosuè"
+   ]
+  ],
+  "lotr": [
+   [
+    "Elijah Wood",
+    "Frodo Baggins"
+   ],
+   [
+    "Ian McKellen",
+    "Gandalf"
+   ],
+   [
+    "Viggo Mortensen",
+    "Aragorn"
+   ],
+   [
+    "Sean Bean",
+    "Boromir"
+   ]
+  ],
+  "metropolis": [
+   [
+    "Brigitte Helm",
+    "Maria / Makine-İnsan"
+   ],
+   [
+    "Gustav Fröhlich",
+    "Freder Fredersen"
+   ],
+   [
+    "Alfred Abel",
+    "Joh Fredersen"
+   ]
+  ],
+  "moderntimes": [
+   [
+    "Charlie Chaplin",
+    "Fabrika işçisi (Şarlo)"
+   ],
+   [
+    "Paulette Goddard",
+    "Kimsesiz kız"
+   ],
+   [
+    "Henry Bergman",
+    "Kafe sahibi"
+   ]
+  ],
+  "monstersinc": [
+   [
+    "John Goodman",
+    "Sulley (ses)"
+   ],
+   [
+    "Billy Crystal",
+    "Mike Wazowski (ses)"
+   ],
+   [
+    "Mary Gibbs",
+    "Boo (ses)"
+   ]
+  ],
+  "odyssey2001": [
+   [
+    "Keir Dullea",
+    "Dave Bowman"
+   ],
+   [
+    "Gary Lockwood",
+    "Frank Poole"
+   ],
+   [
+    "Douglas Rain",
+    "HAL 9000 (ses)"
+   ]
+  ],
+  "oppenheimer": [
+   [
+    "Cillian Murphy",
+    "J. Robert Oppenheimer"
+   ],
+   [
+    "Emily Blunt",
+    "Kitty Oppenheimer"
+   ],
+   [
+    "Matt Damon",
+    "Leslie Groves"
+   ],
+   [
+    "Robert Downey Jr.",
+    "Lewis Strauss"
+   ]
+  ],
+  "panslabyrinth": [
+   [
+    "Ivana Baquero",
+    "Ofelia"
+   ],
+   [
+    "Sergi López",
+    "Yüzbaşı Vidal"
+   ],
+   [
+    "Doug Jones",
+    "Faun"
+   ]
+  ],
+  "parasite": [
+   [
+    "Song Kang-ho",
+    "Kim Ki-taek"
+   ],
+   [
+    "Choi Woo-shik",
+    "Kim Ki-woo"
+   ],
+   [
+    "Park So-dam",
+    "Kim Ki-jung"
+   ],
+   [
+    "Cho Yeo-jeong",
+    "Park Yeon-kyo"
+   ]
+  ],
+  "ratatouille": [
+   [
+    "Patton Oswalt",
+    "Remy (ses)"
+   ],
+   [
+    "Lou Romano",
+    "Linguini (ses)"
+   ],
+   [
+    "Peter O'Toole",
+    "Anton Ego (ses)"
+   ]
+  ],
+  "rocky": [
+   [
+    "Sylvester Stallone",
+    "Rocky Balboa"
+   ],
+   [
+    "Talia Shire",
+    "Adrian"
+   ],
+   [
+    "Burgess Meredith",
+    "Mickey"
+   ],
+   [
+    "Carl Weathers",
+    "Apollo Creed"
+   ]
+  ],
+  "savingryan": [
+   [
+    "Tom Hanks",
+    "Yüzbaşı John Miller"
+   ],
+   [
+    "Matt Damon",
+    "Er James Ryan"
+   ],
+   [
+    "Tom Sizemore",
+    "Çavuş Horvath"
+   ]
+  ],
+  "schindler": [
+   [
+    "Liam Neeson",
+    "Oskar Schindler"
+   ],
+   [
+    "Ben Kingsley",
+    "Itzhak Stern"
+   ],
+   [
+    "Ralph Fiennes",
+    "Amon Göth"
+   ]
+  ],
+  "scissorhands": [
+   [
+    "Johnny Depp",
+    "Edward"
+   ],
+   [
+    "Winona Ryder",
+    "Kim Boggs"
+   ],
+   [
+    "Dianne Wiest",
+    "Peg Boggs"
+   ]
+  ],
+  "seven": [
+   [
+    "Brad Pitt",
+    "Dedektif David Mills"
+   ],
+   [
+    "Morgan Freeman",
+    "Dedektif William Somerset"
+   ],
+   [
+    "Gwyneth Paltrow",
+    "Tracy Mills"
+   ]
+  ],
+  "sixthsense": [
+   [
+    "Bruce Willis",
+    "Malcolm Crowe"
+   ],
+   [
+    "Haley Joel Osment",
+    "Cole Sear"
+   ],
+   [
+    "Toni Collette",
+    "Lynn Sear"
+   ]
+  ],
+  "snowwhite": [
+   [
+    "Adriana Caselotti",
+    "Pamuk Prenses (ses)"
+   ],
+   [
+    "Lucille La Verne",
+    "Kötü Kraliçe (ses)"
+   ],
+   [
+    "Harry Stockwell",
+    "Prens (ses)"
+   ]
+  ],
+  "soundofmusic": [
+   [
+    "Julie Andrews",
+    "Maria"
+   ],
+   [
+    "Christopher Plummer",
+    "Yüzbaşı Georg von Trapp"
+   ],
+   [
+    "Eleanor Parker",
+    "Barones Schraeder"
+   ]
+  ],
+  "spiderman": [
+   [
+    "Tobey Maguire",
+    "Peter Parker"
+   ],
+   [
+    "Kirsten Dunst",
+    "Mary Jane Watson"
+   ],
+   [
+    "Willem Dafoe",
+    "Norman Osborn / Yeşil Goblin"
+   ]
+  ],
+  "spiritedaway": [
+   [
+    "Rumi Hiiragi",
+    "Chihiro (ses)"
+   ],
+   [
+    "Miyu Irino",
+    "Haku (ses)"
+   ],
+   [
+    "Mari Natsuki",
+    "Yubaba (ses)"
+   ]
+  ],
+  "taxidriver": [
+   [
+    "Robert De Niro",
+    "Travis Bickle"
+   ],
+   [
+    "Jodie Foster",
+    "Iris"
+   ],
+   [
+    "Cybill Shepherd",
+    "Betsy"
+   ],
+   [
+    "Harvey Keitel",
+    "Sport"
+   ]
+  ],
+  "tiffany": [
+   [
+    "Audrey Hepburn",
+    "Holly Golightly"
+   ],
+   [
+    "George Peppard",
+    "Paul Varjak"
+   ],
+   [
+    "Patricia Neal",
+    "2-E (Emily Failenson)"
+   ]
+  ],
+  "topgun": [
+   [
+    "Tom Cruise",
+    "Pete \"Maverick\" Mitchell"
+   ],
+   [
+    "Kelly McGillis",
+    "Charlie Blackwood"
+   ],
+   [
+    "Val Kilmer",
+    "Iceman"
+   ],
+   [
+    "Anthony Edwards",
+    "Goose"
+   ]
+  ],
+  "totoro": [
+   [
+    "Noriko Hidaka",
+    "Satsuki (ses)"
+   ],
+   [
+    "Chika Sakamoto",
+    "Mei (ses)"
+   ],
+   [
+    "Hitoshi Takagi",
+    "Totoro (ses)"
+   ]
+  ],
+  "truman": [
+   [
+    "Jim Carrey",
+    "Truman Burbank"
+   ],
+   [
+    "Laura Linney",
+    "Meryl"
+   ],
+   [
+    "Ed Harris",
+    "Christof"
+   ]
+  ],
+  "up": [
+   [
+    "Ed Asner",
+    "Carl Fredricksen (ses)"
+   ],
+   [
+    "Jordan Nagai",
+    "Russell (ses)"
+   ],
+   [
+    "Christopher Plummer",
+    "Charles Muntz (ses)"
+   ]
+  ],
+  "vertigo": [
+   [
+    "James Stewart",
+    "John \"Scottie\" Ferguson"
+   ],
+   [
+    "Kim Novak",
+    "Madeleine / Judy"
+   ],
+   [
+    "Barbara Bel Geddes",
+    "Midge"
+   ]
+  ],
+  "vizontele": [
+   [
+    "Yılmaz Erdoğan",
+    "Deli Emin"
+   ],
+   [
+    "Demet Akbağ",
+    "Siti"
+   ],
+   [
+    "Altan Erkekli",
+    "Nazmi (Belediye Başkanı)"
+   ],
+   [
+    "Cem Yılmaz",
+    "Latif"
+   ]
+  ],
+  "walle": [
+   [
+    "Ben Burtt",
+    "WALL-E (ses)"
+   ],
+   [
+    "Elissa Knight",
+    "EVE (ses)"
+   ],
+   [
+    "Jeff Garlin",
+    "Kaptan (ses)"
+   ]
+  ]
  },
  "notes": {
   "shawshank": "Morgan Freeman ve Tim Robbins'in performansları filmi, gişede başarısız olmasına rağmen tüm zamanların en sevilen filmlerinden biri yaptı.",
@@ -61,6 +1527,11 @@
   "gladiator": "Russell Crowe En İyi Erkek Oyuncu Oscar'ını kazandı; film En İyi Film ödülünü de aldı.",
   "titanic": "11 Oscar ile Ben-Hur ve Yüzüklerin Efendisi: Kralın Dönüşü'yle birlikte rekoru paylaşır.",
   "psycho": "Janet Leigh'in duş sahnesi 78 kamera açısıyla çekildi; sinema tarihinin en ünlü sahnelerinden biridir.",
-  "alien": "Sigourney Weaver'ın Ripley'i, aksiyon sinemasının ilk büyük kadın kahramanlarından sayılır."
+  "alien": "Sigourney Weaver'ın Ripley'i, aksiyon sinemasının ilk büyük kadın kahramanlarından sayılır.",
+  "empire": "Darth Vader'ın \"Ben senin babanım\" dediği sahne, sinema tarihinin en ünlü sürprizlerinden biridir.",
+  "parasite": "En İyi Film Oscar'ını kazanan ilk İngilizce olmayan film.",
+  "snowwhite": "Tarihin ilk uzun metrajlı, renkli ve sesli animasyon filmi.",
+  "hababam": "Rıfat Ilgaz'ın romanından uyarlanan film, devamlarıyla birlikte Türk sinemasının en sevilen serisidir.",
+  "lotr": "Üçleme 17 Oscar kazandı; üç film Yeni Zelanda'da aynı anda çekildi."
  }
 }
